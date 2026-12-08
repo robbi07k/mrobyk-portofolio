@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f5fa">
+  <title>Demo Interaktif | Mas Roby Kusno</title>
+  <meta name="description" content="Coba simulasi interaktif sistem bisnis tanpa login oleh Mas Roby Kusno.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='40' font-weight='800' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/demo.css">
+  <script>
+    (function () {
+      var m = /[?&]lang=(en|id)\b/.exec(location.search);
+      var l = m ? m[1] : null;
+      if (!l) { try { l = localStorage.getItem("portfolio_lang"); } catch (_) {} }
+      if (l === "en" || l === "id") document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+</head>
+<body class="demo-page">
+  <a class="skip-link" href="#demo-main" data-i18n="skip.demo">Langsung ke simulasi</a>
+
+  <header class="demo-bar">
+    <div class="demo-bar__inner">
+      <a class="demo-back" href="./index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+        <span data-i18n="demoPage.back">Portofolio</span>
+      </a>
+      <label class="visually-hidden" for="demo-switcher" data-i18n="aria.demoSwitch">Pilih simulasi demo</label>
+      <select class="demo-switch" id="demo-switcher"></select>
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="aria.lang">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="demo-wa-top" id="demo-wa-top" href="https://wa.me/6281348934399" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+        <span data-i18n="cta.waAsk">Tanya Mas Roby</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="demo-wrap" id="demo-main">
+    <div class="demo-banner">
+      <span data-i18n-html="demoPage.banner"><strong>Mode Simulasi (Tanpa Login)</strong> — Silakan klik, ubah angka, dan coba alurnya. Data contoh tidak tersimpan permanen.</span>
+      <span id="demo-group-badge" class="demo-badge demo-badge--info">Demo</span>
+    </div>
+
+    <header class="demo-header">
+      <h1 id="demo-title">Memuat simulasi…</h1>
+      <p id="demo-subtitle"></p>
+    </header>
+
+    <div id="demo-root"></div>
+
+    <section class="demo-footer-cta" aria-label="Konsultasi" data-i18n-aria="aria.consult">
+      <div>
+        <b data-i18n="demoPage.ctaTitle">Butuh alur seperti ini untuk usaha Anda?</b>
+        <span data-i18n="demoPage.ctaSub">Bisa disesuaikan dengan Google Sheets, formulir web, atau aplikasi yang tim Anda pakai.</span>
+      </div>
+      <a class="demo-btn demo-btn--primary" id="demo-wa-bottom" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n="cta.waConsult">Konsultasi Gratis via WhatsApp</a>
+    </section>
+  </main>
+
+  <script defer src="./js/portfolio-data.js"></script>
+  <script defer src="./js/i18n.js"></script>
+  <script defer src="./js/ai-agent-sim.js"></script>
+  <script defer src="./js/demo-inventory.js"></script>
+  <script defer src="./js/demo-finance.js"></script>
+  <script defer src="./js/demo-website.js"></script>
+  <script defer src="./js/demo-app.js"></script>
+</body>
+</html>

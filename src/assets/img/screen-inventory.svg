@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 480" width="270" height="480">
+  <rect width="270" height="480" fill="#f4f6f9"/>
+  <rect x="0" y="0" width="270" height="64" fill="#2563eb"/>
+  <text x="18" y="28" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#ffffff" opacity="0.85">SIMULASI ANTARMUKA</text>
+  <text x="18" y="48" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Stok Toko &amp; Gudang</text>
+  <rect x="18" y="78" width="234" height="64" rx="14" fill="#ffffff" stroke="#e4e9f0"/>
+  <text x="30" y="102" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="800" fill="#0f1722">7 Perlu Order</text>
+  <text x="30" y="124" font-family="Inter,Segoe UI,sans-serif" font-size="11" fill="#5d6875">14 SKU · Gudang &amp; 2 Cabang</text>
+  <rect x="18" y="150" width="234" height="86" rx="14" fill="#ffffff" stroke="#e4e9f0"/>
+  <rect x="28" y="191" width="20" height="33" rx="5" fill="#cfd8e1"/><rect x="59" y="185" width="20" height="39" rx="5" fill="#cfd8e1"/><rect x="90" y="194" width="20" height="30" rx="5" fill="#cfd8e1"/><rect x="121" y="176" width="20" height="48" rx="5" fill="#cfd8e1"/><rect x="152" y="181" width="20" height="43" rx="5" fill="#cfd8e1"/><rect x="183" y="166" width="20" height="58" rx="5" fill="#cfd8e1"/><rect x="214" y="174" width="20" height="50" rx="5" fill="#2563eb"/>
+  <rect x="18" y="248" width="234" height="52" rx="12" fill="#ffffff" stroke="#e4e9f0" stroke-width="1"/>
+  <text x="30" y="271" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600" fill="#0f1722">Kemasan Cup 16oz</text>
+  <rect x="30" y="278" width="72" height="6" rx="3" fill="#edf0f5"/>
+  <rect x="176" y="263" width="64" height="22" rx="11" fill="#fef2f2"/>
+  <text x="208" y="278" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#dc2626">Sisa 120</text>
+  <rect x="18" y="308" width="234" height="52" rx="12" fill="#ffffff" stroke="#e4e9f0" stroke-width="1"/>
+  <text x="30" y="331" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600" fill="#0f1722">Susu UHT Full Cream</text>
+  <rect x="30" y="338" width="72" height="6" rx="3" fill="#edf0f5"/>
+  <rect x="176" y="323" width="64" height="22" rx="11" fill="#ecfdf5"/>
+  <text x="208" y="338" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#16a34a">Aman 48</text>
+  <rect x="18" y="368" width="234" height="52" rx="12" fill="#ffffff" stroke="#e4e9f0" stroke-width="1"/>
+  <text x="30" y="391" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600" fill="#0f1722">Sirup Vanilla 750ml</text>
+  <rect x="30" y="398" width="72" height="6" rx="3" fill="#edf0f5"/>
+  <rect x="176" y="383" width="64" height="22" rx="11" fill="#fffbeb"/>
+  <text x="208" y="398" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d97706">Tipis 4</text>
+  <rect x="18" y="432" width="234" height="34" rx="17" fill="#2563eb"/>
+  <text x="135" y="453" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Simulasi Data Contoh</text>
+</svg>

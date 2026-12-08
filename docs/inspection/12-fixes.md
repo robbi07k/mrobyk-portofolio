@@ -1,0 +1,17 @@
+# 12 - Perbaikan Fondasi
+
+Nomor baris mengacu pada file setelah perubahan.
+
+| # | File dan baris | Sebelum → sesudah | Alasan |
+|---|---|---|---|
+| 1 | `src/css/base.css:9,117`; `src/css/layout.css:54,166` | `html` memakai `scroll-padding-top` dan `.section` memakai `scroll-margin-top` → hanya `html` yang mengatur offset scroll. | Mencegah offset anchor terhitung ganda di bawah header sticky. |
+| 2 | `src/js/nav.js:1-61`; `src/css/base.css:8,122-124` | Handler klik yang membatalkan anchor, memanggil `scrollIntoView`, dan mengubah history → navigasi anchor native; smooth scroll dan reduced motion ditangani CSS. | Mempertahankan perilaku tautan dan perpindahan fokus keyboard browser. |
+| 3 | `src/js/nav.js:7-13,15-23,25-56`; `src/index.html:37,92`; `src/css/layout.css:107-108` | Scroll-spy dapat kehilangan state pada section tanpa tautan dan memakai `aria-current="true"` → hanya section tertaut diamati, area observasi didekatkan ke header, state terakhir dipertahankan, bagian paling bawah mengaktifkan tautan terakhir, dan nilainya `"location"`. | Mencegah penanda aktif hilang di antara section navigasi dan memakai nilai semantik yang tepat. |
+| 4 | `src/css/layout.css:30-47`; `src/css/tokens.css:39-40` | Tombol kontak header tersembunyi pada viewport mobile → WhatsApp tampil ringkas dengan tinggi sentuh `2.75rem` (44px). | Menjaga CTA kontak selalu tersedia tanpa memadati header sempit. |
+| 5 | `src/css/tokens.css:32`; `src/css/layout.css:77-83` | Bottom nav dapat melebar sepanjang tablet → lebar dibatasi `--bottom-nav-max-width: 26rem` dan dipusatkan. | Menghindari navigasi terlalu lebar pada 600–899px. |
+| 6 | `src/css/tokens.css:15-16`; `src/assets/fonts/` | Font fallback mendahului font proyek dan memuat Trebuchet MS → Plus Jakarta Sans dan DM Sans berada di depan fallback sistem. **DILEWATI:** tidak ada file `.woff2`, sehingga `@font-face` dan preload belum ditambahkan. | Menyiapkan urutan font yang disepakati tanpa mengambil aset dari jaringan. |
+| 7 | `src/css/tokens.css` (token teknis dihapus); `src/css/base.css:32-33,78-87`; `src/css/components.css:9,96,157`; `src/css/layout.css:88` | Token untuk konstanta teknis seperti ukuran visually-hidden, underline, dan lebar border → konstanta teknis ditulis langsung di CSS; token hanya menyimpan nilai desain. | Mengurangi token yang tidak mewakili pilihan desain yang perlu dikonfigurasi. |
+| 8 | `src/css/tokens.css:6`; `src/css/base.css:50`; `src/css/components.css:35,96,157`; `docs/inspection/11-contrast-check.md` | Batas dekoratif berkontras rendah dipakai pada kontrol → ditambahkan `--color-control-border: #71827d` untuk input, outline, chip, dan kartu tautan; rasionya 3.85:1 terhadap background dan 4.05:1 terhadap surface. | Memenuhi ambang kontras non-teks 3:1 pada batas kontrol interaktif. |
+| 9 | `src/css/base.css:30-38` | Tautan umum tidak memiliki state hover khusus → `a:hover` menggunakan `--color-accent-hover`. | Memberi umpan balik hover yang konsisten dan tetap kontras. |
+| 10 | `src/index.html:22` | Favicon memakai URL placeholder yang menghasilkan permintaan gagal → diganti data URI SVG buatan sendiri, berbentuk kotak rounded teal dengan huruf R putih. | Menghindari 404 di Live Server tanpa memakai aset referensi. |
+| 11 | `src/index.html:15-22,109` | Skrip module masih memakai `defer` dan metadata Open Graph belum lengkap → `defer` dihapus; `og:locale` dan `og:site_name` ditambahkan. | Module sudah ditunda otomatis; metadata mengikuti lokal dan memiliki placeholder situs. |

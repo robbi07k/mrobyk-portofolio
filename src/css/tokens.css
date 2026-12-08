@@ -1,0 +1,162 @@
+:root {
+  /* Core palette (mengikuti sistem visual referensi) */
+  --bg: #f4f6f9;
+  --bg-app: #f3f5fa;
+  --bg-sheet: #f4f6fa;
+  --surface: #ffffff;
+  --line: #e3e8ee;
+  --line-app: #e4e9f0;
+  --hair: #edf0f5;
+  --line-strong: #cfd8e1;
+  --ink: #101820;
+  --ink-app: #0f1722;
+  --mute: #56626e;
+  --mute-app: #5d6875;
+  --faint: #98a3b0;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --accent-soft-solid: #eaf1ff;
+  --accent-contrast: #ffffff;
+
+  --green: #0f7a42;
+  --green-soft: #e3f5ea;
+  --dot-live: #22c55e;
+  --bezel: #1f2933;
+  --bezel-dark: #0d1524;
+  --pic: #e9edf2;
+
+  /* Glass & category tints (.t1-.t8 / .k1-.k7) */
+  --t1-bg: #e5eeff;
+  --t1-bg2: #d3e1ff;
+  --t1-fg: #2457d6;
+  --t1-sh: rgba(36, 87, 214, 0.3);
+
+  --t2-bg: #daf4ee;
+  --t2-bg2: #c3ebe1;
+  --t2-fg: #0d7468;
+  --t2-sh: rgba(13, 116, 104, 0.28);
+
+  --t3-bg: #fde5ee;
+  --t3-bg2: #fad0df;
+  --t3-fg: #b8205f;
+  --t3-sh: rgba(184, 32, 95, 0.26);
+
+  --t4-bg: #fff0d8;
+  --t4-bg2: #ffe2b5;
+  --t4-fg: #a65307;
+  --t4-sh: rgba(166, 83, 7, 0.26);
+
+  --t5-bg: #eee7ff;
+  --t5-bg2: #e0d4ff;
+  --t5-fg: #6332d0;
+  --t5-sh: rgba(99, 50, 208, 0.28);
+
+  --t6-bg: #dcf0fd;
+  --t6-bg2: #c4e5fb;
+  --t6-fg: #0b6b9e;
+  --t6-sh: rgba(11, 107, 158, 0.26);
+
+  --t7-bg: #e0f5e5;
+  --t7-bg2: #c9ecd2;
+  --t7-fg: #1d7a37;
+  --t7-sh: rgba(29, 122, 55, 0.26);
+
+  --t8-bg: #edf0f4;
+  --t8-bg2: #dfe4eb;
+  --t8-fg: #3a4757;
+  --t8-sh: rgba(58, 71, 87, 0.22);
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+
+  /* Shadows & motion */
+  --shadow: 0 1px 2px rgba(16, 24, 32, 0.04), 0 8px 24px rgba(16, 24, 32, 0.06);
+  --shadow-app: 0 1px 1px rgba(16, 24, 32, 0.03), 0 6px 18px -6px rgba(28, 52, 104, 0.1), 0 22px 44px -26px rgba(28, 52, 104, 0.16);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Layout sizes */
+  --container-max: 1120px;
+  --phone-h: clamp(340px, calc(100svh - 360px), 420px);
+  --phone-w: calc(var(--phone-h) * 0.563);
+  --bar-h: 74px;
+  --radius-app: 22px;
+
+  /* Aliases untuk kompatibilitas styleguide.html */
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-border: var(--line);
+  --color-control-border: #768390;
+  --color-text: var(--ink);
+  --color-text-muted: var(--mute);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft-solid);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-status: var(--green);
+  --font-heading: var(--font-display);
+  --font-body: var(--font-sans);
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --container-padding: 1rem;
+  --container-padding-desktop: 2rem;
+  --grid-min: 15rem;
+  --bottom-nav-max-width: 26rem;
+  --radius-small: 0.375rem;
+  --radius-medium: 0.75rem;
+  --radius-large: 1.25rem;
+  --radius-pill: 999px;
+  --nav-link-font-size: 0.875rem;
+  --header-action-height: 2.75rem;
+  --icon-size-small: 1rem;
+  --icon-size-medium: 1.25rem;
+  --icon-size-large: 1.5rem;
+  --button-large-height: 3.5rem;
+  --button-large-padding: 1.5rem;
+  --press-scale: 0.98;
+  --disabled-opacity: 0.55;
+  --badge-font-size: 0.75rem;
+  --font-size-small: 0.875rem;
+  --font-size-body-small: 0.9375rem;
+  --font-size-card-title: 1.125rem;
+  --eyebrow-font-size: 0.75rem;
+  --eyebrow-letter-spacing: 0.08em;
+  --line-height-compact: 1.2;
+  --icon-stroke-width: 1.8;
+  --badge-inline-padding: 0.625rem;
+  --badge-min-height: 1.75rem;
+  --section-header-max-width: 42rem;
+  --gallery-label-font-size: 0.75rem;
+  --card-media-ratio: 16 / 10;
+  --steps-number-size: 2.75rem;
+  --transition-standard: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 160ms var(--ease-out);
+  --shadow-soft: var(--shadow);
+  --shadow-raised: var(--shadow-app);
+  --z-header: 20;
+  --z-bottom-nav: 30;
+  --z-skip-link: 100;
+  --duration-fast: 160ms;
+  --easing-standard: var(--ease-out);
+  --header-height-mobile: 4.25rem;
+  --header-height-desktop: 4.75rem;
+  --bottom-nav-height: 4.5rem;
+  --bottom-nav-bottom: 0.75rem;
+  --bottom-nav-link-height: 3.25rem;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --phone-h: clamp(420px, calc(100vh - 210px), 560px);
+    --bar-h: 0px;
+  }
+}

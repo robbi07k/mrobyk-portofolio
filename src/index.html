@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="id" data-tab="home">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6f9">
+  <title>Mas Roby Kusno | Business Automation Specialist</title>
+  <meta name="description" content="Pekerjaan manual di usaha Anda dibikin jalan sendiri. Stok, kasir, gaji, omzet, dan tagihan rapi bersama Mas Roby Kusno.">
+  <meta property="og:title" content="Mas Roby Kusno | Business Automation Specialist">
+  <meta property="og:description" content="Pekerjaan manual di usaha Anda dibikin jalan sendiri. Stok, kasir, gaji, omzet, dan tagihan rapi bersama Mas Roby Kusno.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Mas Roby Kusno">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mas Roby Kusno | Business Automation Specialist">
+  <meta name="twitter:description" content="Jasa otomatisasi bisnis untuk merapikan stok, laporan, tagihan, dan administrasi tim bersama Mas Roby Kusno.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='40' font-weight='800' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/desktop.css">
+  <link rel="stylesheet" href="./css/mobile-app.css">
+  <script>
+    (function () {
+      document.documentElement.setAttribute(
+        "data-tab",
+        (/^#(demo|cek|klien)$/.exec(location.hash) || [0, "home"])[1]
+      );
+      var m = /[?&]lang=(en|id)\b/.exec(location.search);
+      var l = m ? m[1] : null;
+      if (!l) { try { l = localStorage.getItem("portfolio_lang"); } catch (_) {} }
+      if (l === "en" || l === "id") document.documentElement.setAttribute("lang", l);
+    })();
+  </script>
+</head>
+<body>
+  <!-- ==================== MOBILE APP SHELL (< 900px) ==================== -->
+  <div class="app" id="app">
+    <header class="a-bar">
+      <a class="a-me" href="#home" data-tab="home">
+        <img src="./assets/img/avatar-roby.webp" width="42" height="42" alt="Foto Mas Roby Kusno" data-i18n-alt="aria.avatar">
+        <span><b>Mas Roby Kusno</b><small data-i18n="brand.role">Business Automation Specialist</small></span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="aria.lang">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="a-ib" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" aria-label="Chat WhatsApp" data-i18n-aria="aria.wa" data-i18n-wa="default">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg>
+      </a>
+    </header>
+
+    <section class="pane p-home" data-pane="home" aria-label="Beranda" data-i18n-aria="nav.home">
+      <h1 data-i18n-html="hero.title">Automate bisnis Anda, <em>hemat waktu &amp; biaya.</em></h1>
+
+      <div class="a-sec a-pick">
+        <div class="a-head">
+          <h2 data-i18n="hero.pickTitle">Usaha Anda apa?</h2>
+          <span class="a-note" data-i18n="hero.pickNote">Ketuk, lalu lihat isinya</span>
+        </div>
+        <nav class="a-grid" aria-label="Pilih jenis usaha" data-i18n-aria="aria.pickBiz">
+          <button type="button" class="a-ico t4" data-case="biz-fnb" aria-haspopup="dialog" aria-label="F&amp;B: Kafe, resto, katering" data-i18n-aria="aria.bizFnb">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"></path><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5v2M12 3.5v2"></path></svg></i>
+            <span data-i18n="biz.fnb">F&amp;B</span>
+          </button>
+          <button type="button" class="a-ico t1" data-case="biz-toko" aria-haspopup="dialog" aria-label="Toko &amp; retail: Minimarket, toko bangunan" data-i18n-aria="aria.bizToko">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M4 9.5 5.5 4h13L20 9.5V20H4Z"></path><path d="M9 20v-5h6v5"></path></svg></i>
+            <span data-i18n="biz.toko">Toko</span>
+          </button>
+          <button type="button" class="a-ico t3" data-case="biz-online" aria-haspopup="dialog" aria-label="Online shop: Marketplace, TikTok Shop, IG" data-i18n-aria="aria.bizOnline">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h14l-1 12H6Z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></i>
+            <span data-i18n="biz.online">Online shop</span>
+          </button>
+          <button type="button" class="a-ico t2" data-case="biz-jasa" aria-haspopup="dialog" aria-label="Jasa &amp; booking: Salon, studio, laundry, klinik" data-i18n-aria="aria.bizJasa">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i>
+            <span data-i18n="biz.jasa">Jasa</span>
+          </button>
+          <button type="button" class="a-ico t6" data-case="biz-distributor" aria-haspopup="dialog" aria-label="Distributor: Grosir, tim sales lapangan" data-i18n-aria="aria.bizDistributor">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 6h11v10H3Z"></path><path d="M14 9h4l3 3.5V16h-7"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></i>
+            <span data-i18n="biz.distributor">Distributor</span>
+          </button>
+          <button type="button" class="a-ico t5" data-case="biz-kos" aria-haspopup="dialog" aria-label="Kos &amp; properti: Kos, kontrakan, sewa" data-i18n-aria="aria.bizKos">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"></path><path d="M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 8h3M8.5 12h3M8.5 16h3"></path></svg></i>
+            <span data-i18n="biz.kos">Kos</span>
+          </button>
+          <button type="button" class="a-ico t7" data-case="biz-kantor" aria-haspopup="dialog" aria-label="Kantor &amp; tim: Perusahaan, tim 10+ orang" data-i18n-aria="aria.bizKantor">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i>
+            <span data-i18n="biz.kantor">Kantor</span>
+          </button>
+          <a class="a-ico t8" href="#cek" data-tab="cek" aria-label="Lainnya" data-i18n-aria="biz.other">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"></circle></svg></i>
+            <span data-i18n="biz.other">Lainnya</span>
+          </a>
+        </nav>
+      </div>
+
+      <a class="a-feat" href="#demo" data-tab="demo">
+        <span class="orb o1" aria-hidden="true"></span>
+        <span class="orb o2" aria-hidden="true"></span>
+        <span class="ft">
+          <span class="a-pill"><i></i><span><b data-count="30">30</b> <span data-i18n="feat.pill">contoh</span></span></span>
+          <b class="ft-h" data-i18n="feat.title">Lihat alurnya, tanpa login</b>
+          <span class="go"><span data-i18n="feat.go">Lihat demo</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></span>
+        </span>
+        <span class="ph" aria-hidden="true">
+          <img src="./assets/img/hero-inventory-mobile.webp" alt="" width="270" height="480">
+        </span>
+      </a>
+
+      <!-- Kartu Layanan Menonjol: AI Agent untuk Operasional Usaha (Mobile) -->
+      <div class="a-ai-banner">
+        <span class="a-ai-pill" data-i18n="aiAgent.badge">Layanan Unggulan</span>
+        <h2 data-i18n="aiAgent.title">AI Agent untuk Operasional Usaha</h2>
+        <p data-i18n="aiAgent.subtitle">Asisten AI yang terhubung ke data usaha Anda. Cukup perintah lewat chat.</p>
+        <div class="a-ai-actions">
+          <button type="button" class="a-ai-btn" data-demo="ai-agent" data-i18n="aiAgent.openDetail">Lihat detail &amp; simulasi</button>
+          <a class="a-ai-btn-ghost" href="./demo.html?app=ai-agent" data-i18n="aiAgent.tryPage">Buka Halaman Simulasi</a>
+        </div>
+      </div>
+
+      <!-- TUGAS 1: Section Tentang Saya (Mobile, sebelum Cara kerja sama) -->
+      <div class="a-sec a-about">
+        <div class="a-head"><h2 data-i18n="about.titlePlain">Tentang saya</h2></div>
+        <div class="a-about-card">
+          <p data-i18n="about.p1">Halo, saya Roby. Sebelumnya saya bekerja sebagai Plant Engineer di perusahaan kontraktor pertambangan. Dari sana saya memahami bahwa pekerjaan berulang dan alur yang berbelit bisa menyita waktu, biaya, dan tenaga.</p>
+          <p class="a-about-sub" data-i18n="about.p2">Sekarang saya membantu pemilik usaha merapikan pekerjaan seperti itu lewat sistem yang disesuaikan dengan kebutuhan, dengan tujuan:</p>
+          <ul class="a-benefits">
+            <li class="a-benefit t2">
+              <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i>
+              <span data-i18n="about.b1">Hemat biaya: mengurangi pemborosan dan kerja ulang</span>
+            </li>
+            <li class="a-benefit t1">
+              <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></i>
+              <span data-i18n="about.b2">Kerja efisien: tugas rutin selesai lebih cepat</span>
+            </li>
+            <li class="a-benefit t5">
+              <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m13 2-8 12h7l-1 8 8-12h-7Z"></path></svg></i>
+              <span data-i18n="about.b3">Lebih produktif: tim fokus ke hal yang lebih penting</span>
+            </li>
+            <li class="a-benefit t4">
+              <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M12 3 4 6.5v5.5c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5Z"></path><path d="m9 12 2 2 4-4"></path></svg></i>
+              <span data-i18n="about.b4">Lebih aman: risiko dan kesalahan lebih cepat ketahuan</span>
+            </li>
+            <li class="a-benefit t6">
+              <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="3"></rect><path d="M8 9h8M8 13h6M8 17h4"></path></svg></i>
+              <span data-i18n="about.b5">Sistem sederhana: alur ringkas dan mudah diikuti</span>
+            </li>
+          </ul>
+          <div class="a-promises">
+            <h3 data-i18n="about.promisesTitle">Yang bisa saya janjikan:</h3>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr1">Mulai dari satu masalah dulu, tidak langsung sistem besar</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr2">Dijelaskan dengan bahasa sehari-hari</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr3">Anda diajari sampai bisa memakainya sendiri</span></li>
+            </ul>
+          </div>
+          <p class="a-about-close" data-i18n="about.close">Ceritakan pekerjaan yang paling merepotkan, kita buat jadi lebih mudah.</p>
+          <a class="a-wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+            <span data-i18n="cta.wa">Chat WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="a-sec">
+        <div class="a-head"><h2 data-i18n="how.titleMobile">Cara kerja sama</h2></div>
+        <ol class="a-how">
+          <li>
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg><span class="n">1</span></i>
+            <span><b data-i18n="how.s1.t">Ngobrol dulu, gratis</b><small data-i18n="how.s1.d">Ngobrol 30 menit. Ceritakan pekerjaan yang paling makan waktu.</small></span>
+          </li>
+          <li>
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3" y="3" width="18" height="18" rx="5"></rect><path d="M10 8.5v7l6-3.5Z"></path></svg><span class="n">2</span></i>
+            <span><b data-i18n="how.s2.t">Coba demonya</b><small data-i18n="how.s2.d">Lihat dan coba langsung contoh sistem yang paling mirip usaha Anda.</small></span>
+          </li>
+          <li>
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m14.5 6.5 3 3M4 20l3.5-.8L19 7.7a2.1 2.1 0 0 0-3-3L4.6 16.4Z"></path></svg><span class="n">3</span></i>
+            <span><b data-i18n="how.s3.t">Saya bangunkan</b><small data-i18n="how.s3.d">Solusi disusun di atas Google Sheets atau alat kerja yang sudah Anda pakai.</small></span>
+          </li>
+          <li>
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15Z"></path><path d="M10 21h4"></path></svg><span class="n">4</span></i>
+            <span><b data-i18n="how.s4.t">Anda pantau dari HP</b><small data-i18n="how.s4.d">Angka, rekap, dan pengingat berjalan lebih teratur.</small></span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="a-sec">
+        <div class="a-head"><h2 data-i18n="proj.titleMobile">Proyek contoh</h2></div>
+        <div class="a-group">
+          <div class="a-rows">
+            <button class="a-li" type="button" data-case="hris">
+              <span class="th w"><img src="./assets/img/card-hris.svg" alt="" loading="lazy"></span>
+              <span class="tx"><b>HRIS: absen GPS sampai slip gaji</b><small>Absensi, cuti, dan lembur tersusun otomatis ke slip gaji.</small></span>
+              <i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i>
+            </button>
+            <button class="a-li" type="button" data-case="sales-app">
+              <span class="th w"><img src="./assets/img/card-sales-app.svg" alt="" loading="lazy"></span>
+              <span class="tx"><b>Aplikasi tim sales lapangan</b><small>Kunjungan, omzet, dan KPI tiap sales di satu tampilan.</small></span>
+              <i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i>
+            </button>
+            <button class="a-li" type="button" data-case="ai-telepon">
+              <span class="th w"><img src="./assets/img/card-ai-telepon.svg" alt="" loading="lazy"></span>
+              <span class="tx"><b>Asisten AI untuk telepon &amp; pemesanan jasa</b><small>Catat permintaan dan booking otomatis lalu teruskan ke tim.</small></span>
+              <i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i>
+            </button>
+            <a class="a-li more" href="#klien" data-tab="klien">
+              <span class="tx"><b data-i18n="proj.allLink">Lihat semua contoh proyek</b></span>
+              <i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="a-end">
+        <b data-i18n="close.titlePlain">Mulai dari ngobrol dulu.</b>
+        <a class="a-wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+          <span data-i18n="cta.wa">Chat WhatsApp</span>
+        </a>
+        <small data-i18n="cta.waNote">30 menit, gratis · Email: robbi07k@gmail.com</small>
+      </div>
+    </section>
+
+    <section class="pane p-demo" data-pane="demo" aria-label="Demo" data-i18n-aria="nav.demo">
+      <h1 data-i18n="demo.paneTitle">Demo</h1>
+      <p class="a-sub"><b data-count="30">30</b> <span data-i18n="demo.paneSubSuffix">simulasi sistem &amp; dashboard, data contoh.</span></p>
+
+      <nav class="a-jumps" aria-label="Lompat ke kelompok" data-i18n-aria="aria.jumpGroup">
+        <a class="a-jump t1 on" href="#g-operasional" data-g="operasional">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg><span class="n">11</span></i>
+          <span data-i18n="jump.stok">Stok</span>
+        </a>
+        <a class="a-jump t2" href="#g-hris" data-g="hris">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg><span class="n">4</span></i>
+          <span data-i18n="jump.gaji">Gaji</span>
+        </a>
+        <a class="a-jump t3" href="#g-sales" data-g="sales">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 17 9 11l4 4 8-8v12H3Z" stroke="none"></path><path d="m3 17 6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg><span class="n">4</span></i>
+          <span data-i18n="jump.sales">Sales</span>
+        </a>
+        <a class="a-jump t4" href="#g-keuangan" data-g="keuangan">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg><span class="n">3</span></i>
+          <span data-i18n="jump.kas">Kas</span>
+        </a>
+        <a class="a-jump t5" href="#g-dashboard" data-g="dashboard">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="7" y="11" width="3" height="6" rx="1" stroke="none"></rect><rect class="f" x="12" y="7" width="3" height="10" rx="1" stroke="none"></rect><rect class="f" x="17" y="9" width="3" height="8" rx="1" stroke="none"></rect><path d="M4 4v15a1 1 0 0 0 1 1h15"></path><path d="M8.5 16v-4M13.5 16V8M18.5 16v-6"></path></svg><span class="n">6</span></i>
+          <span data-i18n="jump.laporan">Laporan</span>
+        </a>
+        <a class="a-jump t6" href="#g-ai" data-g="ai">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg><span class="n">2</span></i>
+          <span data-i18n="jump.ai">AI Agent</span>
+        </a>
+      </nav>
+
+      <div class="a-group" id="g-operasional">
+        <div class="a-gh"><i class="t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><b data-i18n="grp.operasional">Stok &amp; operasional</b><span>11</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="kasir"><span class="th"><img src="./assets/img/screen-kasir.svg" alt="" loading="lazy"></span><span class="tx"><b>Kasir &amp; stok</b><small>Jualan, stok, dan bon pelanggan dari HP kasir.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="stok-opname"><span class="th"><img src="./assets/img/screen-stok-opname.svg" alt="" loading="lazy"></span><span class="tx"><b>Stok opname</b><small>Selisih hitung fisik vs sistem, dan barang keluar tanpa alasan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="jastip"><span class="th"><img src="./assets/img/screen-jastip.svg" alt="" loading="lazy"></span><span class="tx"><b>Rekap jastip</b><small>Pesanan per pelanggan, daftar belanja per toko, sisa tagihan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="status-order"><span class="th"><img src="./assets/img/screen-status-order.svg" alt="" loading="lazy"></span><span class="tx"><b>Status order per nota</b><small>Nota yang telat janji dan yang siap diambil, per staf.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="inventory"><span class="th"><img src="./assets/img/screen-inventory.svg" alt="" loading="lazy"></span><span class="tx"><b>Stok toko &amp; gudang</b><small>Barang yang perlu dikirim dan dipesan hari ini.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="tutup-toko"><span class="th"><img src="./assets/img/screen-tutup-toko.svg" alt="" loading="lazy"></span><span class="tx"><b>Laporan tutup toko</b><small>Kas, checklist, dan selisih tiap outlet tiap malam.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="booking"><span class="th"><img src="./assets/img/screen-booking.svg" alt="" loading="lazy"></span><span class="tx"><b>Booking &amp; DP</b><small>Jadwal, uang muka, dan aturan batal yang tertulis.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="property-kpi"><span class="th"><img src="./assets/img/screen-property-kpi.svg" alt="" loading="lazy"></span><span class="tx"><b>Kos-kosan</b><small>Kamar terisi, kosong, dan yang telat bayar.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="rental"><span class="th"><img src="./assets/img/screen-rental.svg" alt="" loading="lazy"></span><span class="tx"><b>Sewa properti, 2 bahasa</b><small>Tunggakan sewa dan kontrak yang mau habis.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="kanban"><span class="th"><img src="./assets/img/screen-kanban.svg" alt="" loading="lazy"></span><span class="tx"><b>Papan proyek tim</b><small>Tugas yang telat dan siapa yang kebanyakan kerjaan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="coaching"><span class="th"><img src="./assets/img/screen-coaching.svg" alt="" loading="lazy"></span><span class="tx"><b>Progres klien</b><small>Klien yang mulai kendor ketahuan lebih dulu.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group" id="g-hris">
+        <div class="a-gh"><i class="t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><b data-i18n="grp.hris">HR &amp; gaji</b><span>4</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="laporan-tim"><span class="th"><img src="./assets/img/screen-laporan-tim.svg" alt="" loading="lazy"></span><span class="tx"><b>Laporan harian tim</b><small>Siapa sudah lapor, siapa di bawah target, catatan tiap orang.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="payroll"><span class="th"><img src="./assets/img/screen-payroll.svg" alt="" loading="lazy"></span><span class="tx"><b>Gaji, BPJS &amp; PPh 21</b><small>Perhitungan gaji, potongan, dan slip gaji otomatis.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="hr-attrition"><span class="th"><img src="./assets/img/screen-hr-attrition.svg" alt="" loading="lazy"></span><span class="tx"><b>Turnover karyawan</b><small>Kantor yang lewat batas dan siapa yang mungkin keluar.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="happyhere"><span class="th"><img src="./assets/img/screen-happyhere.svg" alt="" loading="lazy"></span><span class="tx"><b>Portal kegiatan karyawan</b><small>Acara kantor, panitia, anggaran, dan dokumentasi.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group" id="g-sales">
+        <div class="a-gh"><i class="t3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 17 9 11l4 4 8-8v12H3Z" stroke="none"></path><path d="m3 17 6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></i><b data-i18n="grp.sales">Sales &amp; calon pelanggan</b><span>4</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="sales-crm"><span class="th"><img src="./assets/img/screen-sales-crm.svg" alt="" loading="lazy"></span><span class="tx"><b>Pipeline penjualan</b><small>Deal yang closing bulan ini dan yang macet.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="commission"><span class="th"><img src="./assets/img/screen-commission.svg" alt="" loading="lazy"></span><span class="tx"><b>Komisi tim sales</b><small>Siapa capai target, dan kenapa komisinya segitu.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="leads"><span class="th"><img src="./assets/img/screen-leads.svg" alt="" loading="lazy"></span><span class="tx"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="website-usaha"><span class="th"><img src="./assets/img/screen-website-usaha.svg" alt="" loading="lazy"></span><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group" id="g-keuangan">
+        <div class="a-gh"><i class="t4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><b data-i18n="grp.keuangan">Kas &amp; untung</b><span>3</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="hpp"><span class="th"><img src="./assets/img/screen-hpp.svg" alt="" loading="lazy"></span><span class="tx"><b>HPP &amp; untung per produk</b><small>Harga bahan naik, untung per kanal langsung kelihatan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="budget"><span class="th"><img src="./assets/img/screen-budget.svg" alt="" loading="lazy"></span><span class="tx"><b>Kas &amp; anggaran</b><small>Sisa kas akhir bulan dan pos yang lewat anggaran.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="laporan-keuangan"><span class="th"><img src="./assets/img/screen-laporan-keuangan.svg" alt="" loading="lazy"></span><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group" id="g-dashboard">
+        <div class="a-gh"><i class="t5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="7" y="11" width="3" height="6" rx="1" stroke="none"></rect><rect class="f" x="12" y="7" width="3" height="10" rx="1" stroke="none"></rect><rect class="f" x="17" y="9" width="3" height="8" rx="1" stroke="none"></rect><path d="M4 4v15a1 1 0 0 0 1 1h15"></path><path d="M8.5 16v-4M13.5 16V8M18.5 16v-6"></path></svg></i><b data-i18n="grp.dashboard">Laporan &amp; dashboard</b><span>6</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="root-cause"><span class="th"><img src="./assets/img/screen-root-cause.svg" alt="" loading="lazy"></span><span class="tx"><b>Kenapa omzet turun</b><small>Cabang, segmen, dan channel yang paling berpengaruh.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="trend"><span class="th"><img src="./assets/img/screen-trend.svg" alt="" loading="lazy"></span><span class="tx"><b>Proyeksi omzet</b><small>Omzet bulan depan, plus puncak periode ramai.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="dash-ads"><span class="th w"><img src="./assets/img/card-dash-ads.svg" alt="" loading="lazy"></span><span class="tx"><b>Dashboard iklan: mana yang balik modal</b><small>Simulasi dashboard Looker Studio / Sheets</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="dash-prod"><span class="th w"><img src="./assets/img/card-dash-prod.svg" alt="" loading="lazy"></span><span class="tx"><b>Produk mana yang benar-benar untung</b><small>Simulasi analisis margin per produk</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="dash-mrr"><span class="th w"><img src="./assets/img/card-dash-mrr.svg" alt="" loading="lazy"></span><span class="tx"><b>Langganan: pendapatan dan churn</b><small>Simulasi pantauan retensi pelanggan</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="app-clean"><span class="th w"><img src="./assets/img/card-app-clean.svg" alt="" loading="lazy"></span><span class="tx"><b>100 ribu baris berantakan jadi rapi</b><small>Simulasi pembersihan &amp; penyatuan tabel data</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group" id="g-ai">
+        <div class="a-gh"><i class="t6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg></i><b data-i18n="grp.ai">AI &amp; otomasi</b><span>2</span></div>
+        <div class="a-rows">
+          <button type="button" class="a-li" data-demo="ai-agent"><span class="th w"><img src="./assets/img/card-ai-agent.svg" alt="" loading="lazy"></span><span class="tx"><b>AI Agent untuk Operasional Usaha</b><small>Asisten AI yang terhubung ke data usaha Anda. Cukup perintah lewat chat.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button type="button" class="a-li" data-demo="ai"><span class="th w"><img src="./assets/img/card-ai-telepon.svg" alt="" loading="lazy"></span><span class="tx"><b>AI balas chat dan angkat telepon</b><small>Jawaban dicek ke data usaha dulu sebelum dikirim.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pane p-cek" data-pane="cek" aria-label="Cek bisnis" data-i18n-aria="nav.cek">
+      <h1 data-i18n="quiz.title">Cek bisnis Anda</h1>
+      <p class="a-sub" data-i18n="quiz.sub">4 tap. Lihat apa yang bisa di-automate.</p>
+      <div class="quiz" data-step="1">
+        <div class="q-nav">
+          <button type="button" class="a-ib q-back" aria-label="Pertanyaan sebelumnya" data-i18n-aria="aria.backQ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+          </button>
+          <div class="q-bar" aria-hidden="true"><i></i></div>
+          <span class="q-count">1/4</span>
+        </div>
+
+        <fieldset class="q" data-step="1">
+          <legend data-i18n="quiz.q1">Bisnis Anda apa?</legend>
+          <div class="q-grid four">
+            <button type="button" class="q-tile t1" data-q="biz" data-v="toko" data-l="Toko"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M4 9.5 5.5 4h13L20 9.5V20H4Z"></path><path d="M9 20v-5h6v5"></path></svg></i><span data-i18n="biz.toko">Toko</span></button>
+            <button type="button" class="q-tile t3" data-q="biz" data-v="online" data-l="Online shop"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h14l-1 12H6Z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></i><span data-i18n="biz.online">Online shop</span></button>
+            <button type="button" class="q-tile t4" data-q="biz" data-v="fnb" data-l="F&amp;B"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"></path><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5v2M12 3.5v2"></path></svg></i><span data-i18n="biz.fnb">F&amp;B</span></button>
+            <button type="button" class="q-tile t2" data-q="biz" data-v="jasa" data-l="Jasa"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span data-i18n="biz.jasa">Jasa</span></button>
+            <button type="button" class="q-tile t5" data-q="biz" data-v="kos" data-l="Kos"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"></path><path d="M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 8h3M8.5 12h3M8.5 16h3"></path></svg></i><span data-i18n="biz.kos">Kos</span></button>
+            <button type="button" class="q-tile t6" data-q="biz" data-v="distributor" data-l="Distributor"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 6h11v10H3Z"></path><path d="M14 9h4l3 3.5V16h-7"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></i><span data-i18n="biz.distributor">Distributor</span></button>
+            <button type="button" class="q-tile t7" data-q="biz" data-v="kantor" data-l="Kantor"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><span data-i18n="biz.kantor">Kantor</span></button>
+            <button type="button" class="q-tile t8" data-q="biz" data-v="lain" data-l="Lainnya"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"></circle></svg></i><span data-i18n="biz.other">Lainnya</span></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-step="2">
+          <legend data-i18n="quiz.q2">Tim berapa orang?</legend>
+          <div class="q-opts">
+            <button type="button" class="q-opt" data-q="team" data-v="1" data-l="Sendiri" data-i18n="quiz.t1">Sendiri</button>
+            <button type="button" class="q-opt" data-q="team" data-v="2-10" data-l="2 sampai 10" data-i18n="quiz.t2">2 sampai 10</button>
+            <button type="button" class="q-opt" data-q="team" data-v="11-50" data-l="11 sampai 50" data-i18n="quiz.t3">11 sampai 50</button>
+            <button type="button" class="q-opt" data-q="team" data-v="50+" data-l="Lebih dari 50" data-i18n="quiz.t4">Lebih dari 50</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-step="3">
+          <legend data-i18n="quiz.q3">Sekarang dicatat di mana?</legend>
+          <div class="q-opts">
+            <button type="button" class="q-opt" data-q="tool" data-v="kertas" data-l="Buku / kertas"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 4.5h10a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2Z"></path><path d="M5 18a2 2 0 0 1 2-2h10M9 8h5"></path></svg></i><span data-i18n="quiz.tool1">Buku / kertas</span></button>
+            <button type="button" class="q-opt" data-q="tool" data-v="excel" data-l="Excel / Sheets"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span data-i18n="quiz.tool2">Excel / Sheets</span></button>
+            <button type="button" class="q-opt" data-q="tool" data-v="wa" data-l="Chat WhatsApp"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span data-i18n="quiz.tool3">Chat WhatsApp</span></button>
+            <button type="button" class="q-opt" data-q="tool" data-v="app" data-l="Aplikasi lain"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="6.5" y="2.5" width="11" height="19" rx="2.5"></rect><path d="M11 18h2"></path></svg></i><span data-i18n="quiz.tool4">Aplikasi lain</span></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-step="4">
+          <legend data-i18n="quiz.q4">Apa yang paling makan waktu?</legend>
+          <p class="q-note" data-i18n="quiz.q4note">Pilih satu atau lebih.</p>
+          <div class="q-grid three">
+            <button type="button" class="q-tile t1" data-q="pain" data-v="stok" data-l="Stok &amp; order"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><span data-i18n="quiz.p1">Stok &amp; order</span></button>
+            <button type="button" class="q-tile t2" data-q="pain" data-v="gaji" data-l="Gaji &amp; absen"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><span data-i18n="quiz.p2">Gaji &amp; absen</span></button>
+            <button type="button" class="q-tile t4" data-q="pain" data-v="kas" data-l="Tagihan &amp; kas"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><span data-i18n="quiz.p3">Tagihan &amp; kas</span></button>
+            <button type="button" class="q-tile t5" data-q="pain" data-v="laporan" data-l="Laporan"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="7" y="11" width="3" height="6" rx="1" stroke="none"></rect><rect class="f" x="12" y="7" width="3" height="10" rx="1" stroke="none"></rect><rect class="f" x="17" y="9" width="3" height="8" rx="1" stroke="none"></rect><path d="M4 4v15a1 1 0 0 0 1 1h15"></path><path d="M8.5 16v-4M13.5 16V8M18.5 16v-6"></path></svg></i><span data-i18n="quiz.p4">Laporan</span></button>
+            <button type="button" class="q-tile t6" data-q="pain" data-v="chat" data-l="Balas chat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span data-i18n="quiz.p5">Balas chat</span></button>
+            <button type="button" class="q-tile t3" data-q="pain" data-v="jadwal" data-l="Jadwal"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span data-i18n="quiz.p6">Jadwal</span></button>
+          </div>
+          <button type="button" class="a-wa q-done" disabled><span data-i18n="quiz.done">Lihat hasil</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></button>
+        </fieldset>
+
+        <div class="q-result" data-step="5">
+          <div class="r-head">
+            <i class="t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M11 3.5 12.9 8.6 18 10.5 12.9 12.4 11 17.5 9.1 12.4 4 10.5 9.1 8.6Z"></path><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z"></path></svg></i>
+            <div><small data-i18n="quiz.resSmall">Hasil cek</small><b data-i18n="quiz.resTitle">Ini yang bisa di-automate</b></div>
+          </div>
+          <div class="a-group">
+            <div class="a-rows r-list">
+              <button type="button" class="a-li r-ai" data-demo="ai">
+                <span class="th w r-ico t6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg></span>
+                <span class="tx"><b>AI balas chat dan angkat telepon</b><small>Jawaban dicek ke data dulu.</small></span>
+                <i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i>
+              </button>
+            </div>
+          </div>
+          <a class="a-wa r-wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+            <span data-i18n="quiz.sendWa">Kirim hasil ke Mas Roby</span>
+          </a>
+          <button type="button" class="a-ghost q-redo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"></path></svg>
+            <span data-i18n="quiz.redo">Ulangi</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pane p-klien" data-pane="klien" aria-label="Proyek" data-i18n-aria="nav.projects">
+      <h1 data-i18n="proj.paneTitle">Proyek</h1>
+      <p class="a-sub" data-i18n="proj.paneSub">Contoh alur sistem &amp; template solusi yang bisa disesuaikan untuk usaha Anda.</p>
+      <div class="a-stats three">
+        <div class="a-stat"><span><b data-count="10">10</b><small data-i18n="proj.stat1">proyek contoh</small></span></div>
+        <div class="a-stat"><span><b data-count="30">30</b><small data-i18n="proj.stat2">demo interaktif</small></span></div>
+        <div class="a-stat"><span><b data-count="7">7</b><small data-i18n="proj.stat3">sektor usaha</small></span></div>
+      </div>
+      <p class="a-hint" data-i18n="proj.hint">Ketuk kartu untuk melihat contoh masalah, solusi, dan cakupan sistem.</p>
+
+      <div class="a-group">
+        <div class="a-gh plain"><b data-i18n="proj.grp1">Aplikasi &amp; sistem</b><span>5</span></div>
+        <div class="a-rows">
+          <button class="a-li" type="button" data-case="hris"><span class="th w"><img src="./assets/img/card-hris.svg" alt="" loading="lazy"></span><span class="tx"><b>HRIS: absen GPS sampai slip gaji</b><small>Absensi, cuti, dan lembur tersusun otomatis ke slip gaji.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="sales-app"><span class="th w"><img src="./assets/img/card-sales-app.svg" alt="" loading="lazy"></span><span class="tx"><b>Aplikasi tim sales lapangan</b><small>Kunjungan, omzet, dan KPI tiap sales di satu tampilan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="app-pm"><span class="th w"><img src="./assets/img/card-app-kanban.svg" alt="" loading="lazy"></span><span class="tx"><b>Papan proyek &amp; beban kerja tim</b><small>Pantau progres tugas dan kapasitas tim secara langsung.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="owner-dash"><span class="th w"><img src="./assets/img/card-owner-dash.svg" alt="" loading="lazy"></span><span class="tx"><b>Dashboard owner &amp; pengingat tagihan</b><small>Omzet, tagihan lewat tempo, dan prioritas penagihan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="customer-app"><span class="th w"><img src="./assets/img/card-customer-app.svg" alt="" loading="lazy"></span><span class="tx"><b>Aplikasi pelanggan B2B</b><small>Pelanggan cek order, surat jalan, dan invoice sendiri dari HP.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+
+      <div class="a-group">
+        <div class="a-gh plain"><b data-i18n="proj.grp2">AI &amp; alur otomasi</b><span>5</span></div>
+        <div class="a-rows">
+          <button class="a-li" type="button" data-case="ai-telepon"><span class="th w"><img src="./assets/img/card-ai-telepon.svg" alt="" loading="lazy"></span><span class="tx"><b>Asisten AI untuk telepon &amp; pemesanan jasa</b><small>Catat permintaan dan booking otomatis lalu teruskan ke tim.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="old-support"><span class="th w"><img src="./assets/img/card-old-support.svg" alt="" loading="lazy"></span><span class="tx"><b>Asisten layanan pelanggan berbasis data</b><small>Cek data stok dan status order dulu sebelum membalas pelanggan.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="old-sync"><span class="th w"><img src="./assets/img/card-old-sync.svg" alt="" loading="lazy"></span><span class="tx"><b>Sinkronisasi pesanan toko online anti-hilang</b><small>Verifikasi otomatis agar tidak ada order yang terlewat.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="old-invoice"><span class="th w"><img src="./assets/img/card-old-invoice.svg" alt="" loading="lazy"></span><span class="tx"><b>Pembacaan &amp; pengecekan invoice supplier</b><small>Ekstrak faktur PDF dan deteksi nomor invoice duplikat otomatis.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          <button class="a-li" type="button" data-case="old-report"><span class="th w"><img src="./assets/img/card-old-report.svg" alt="" loading="lazy"></span><span class="tx"><b>Laporan mingguan otomatis &amp; tervalidasi</b><small>Kompilasi laporan rutin lengkap dengan pengecekan konsistensi angka.</small></span><i class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="a-nav" aria-label="Navigasi" data-i18n-aria="aria.nav">
+      <a href="#home" data-tab="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 10.2 12 3l9 7.2V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"></path></svg><span data-i18n="nav.home">Beranda</span></a>
+      <a href="#demo" data-tab="demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3" y="3" width="18" height="18" rx="5"></rect><path d="M10 8.5v7l6-3.5Z"></path></svg><span data-i18n="nav.demo">Demo</span></a>
+      <a href="#cek" data-tab="cek"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M11 3.5 12.9 8.6 18 10.5 12.9 12.4 11 17.5 9.1 12.4 4 10.5 9.1 8.6Z"></path><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z"></path></svg><span data-i18n="nav.cek">Cek</span></a>
+      <a href="#klien" data-tab="klien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3" y="7" width="18" height="13" rx="2.5"></rect><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"></path></svg><span data-i18n="nav.projects">Proyek</span></a>
+      <a class="chat" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" aria-label="Chat WhatsApp" data-i18n-aria="aria.wa" data-i18n-wa="default"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="nav.chat">Chat</span></a>
+    </nav>
+
+    <dialog class="a-sheet" aria-label="Detail" data-i18n-aria="aria.detail">
+      <div class="sh-in">
+        <div class="grip" aria-hidden="true"></div>
+        <button class="sh-x" type="button" aria-label="Tutup" data-i18n-aria="aria.close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+        <div class="sh-body"></div>
+      </div>
+    </dialog>
+  </div>
+
+  <!-- ==================== DESKTOP VIEW (>= 900px) ==================== -->
+  <a class="skip-link" href="#main" data-i18n="skip">Langsung ke isi</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#main" aria-label="Mas Roby Kusno, ke beranda" data-i18n-aria="aria.brand">
+        <span class="logo" aria-hidden="true">R</span>
+        <span class="name"><b>Mas Roby Kusno</b><span class="role" data-i18n="brand.role">Business Automation Specialist</span></span>
+      </a>
+      <div class="top-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="aria.lang">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="chip-btn wa-top" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n="cta.wa" data-i18n-wa="default">Chat WhatsApp</a>
+        <button class="menu-btn" type="button" aria-haspopup="dialog" aria-expanded="false" data-i18n="aria.menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="menu" aria-label="Menu" data-i18n-aria="aria.menu">
+    <div class="menu-in">
+      <div class="grip" aria-hidden="true"></div>
+      <div class="menu-head">
+        <b data-i18n="menu.title">Navigasi cepat</b>
+        <button class="chip-btn" type="button" data-close data-i18n="menu.close">Tutup</button>
+      </div>
+      <nav>
+        <a href="#main" aria-current="page"><span data-i18n="menu.home">Beranda</span><span></span></a>
+        <button type="button" data-demo="ai-agent"><span data-i18n="menu.aiAgent">AI Agent Operasional</span><span data-i18n="menu.aiAgentMeta">Simulasi</span></button>
+        <a href="#usaha"><span data-i18n="menu.usaha">Pilih jenis usaha</span><span data-i18n="menu.usahaMeta">7 kategori</span></a>
+        <a href="#client"><span data-i18n="menu.client">Proyek contoh</span><span data-i18n="menu.clientMeta">10 studi kasus</span></a>
+        <a href="#demo"><span data-i18n="menu.demo">Semua simulasi</span><span data-i18n="menu.demoMeta">30 contoh</span></a>
+        <a href="#tentang"><span data-i18n="about.titlePlain">Tentang saya</span><span></span></a>
+        <a href="#cara-kerja"><span data-i18n="menu.cara">Cara kerja</span><span data-i18n="menu.caraMeta">4 langkah</span></a>
+        <button type="button" data-open-quiz><span data-i18n="menu.cek">Cek bisnis Anda</span><span data-i18n="menu.cekMeta">60 detik</span></button>
+        <a href="mailto:robbi07k@gmail.com"><span data-i18n="menu.email">Email</span><span>robbi07k@gmail.com</span></a>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <section class="hero hero-home">
+      <div class="wrap">
+        <div class="copy">
+          <div class="who">
+            <img src="./assets/img/avatar-roby.webp" width="44" height="44" alt="Foto Mas Roby Kusno" data-i18n-alt="aria.avatar">
+            <div><b>Mas Roby Kusno</b><span data-i18n="brand.role">Business Automation Specialist</span></div>
+          </div>
+          <h1 data-i18n-html="hero.title">Automate bisnis Anda, <em>hemat waktu &amp; biaya.</em></h1>
+          <p class="lead" data-i18n="hero.lead">Sistem dan laporan rapi untuk stok, gaji, omzet, dan tagihan di atas alat kerja yang sudah Anda pakai. Pilih jenis usaha Anda di bawah.</p>
+          <div class="pick">
+            <p class="pick-q"><span data-i18n="hero.pickTitle">Usaha Anda apa?</span> <span data-i18n="hero.pickDesktopNote">30 simulasi alur siap dilihat.</span></p>
+            <div class="pick-row">
+              <a class="pk" href="#usaha" data-biz="fnb"><i class="k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"></path><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5v2M12 3.5v2"></path></svg></i><span data-i18n="biz.fnbFull">F&amp;B</span></a>
+              <a class="pk" href="#usaha" data-biz="toko"><i class="k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M4 9.5 5.5 4h13L20 9.5V20H4Z"></path><path d="M9 20v-5h6v5"></path></svg></i><span data-i18n="biz.tokoFull">Toko &amp; retail</span></a>
+              <a class="pk" href="#usaha" data-biz="online"><i class="k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h14l-1 12H6Z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></i><span data-i18n="biz.online">Online shop</span></a>
+              <a class="pk" href="#usaha" data-biz="jasa"><i class="k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span data-i18n="biz.jasaFull">Jasa &amp; booking</span></a>
+              <a class="pk" href="#usaha" data-biz="distributor"><i class="k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 6h11v10H3Z"></path><path d="M14 9h4l3 3.5V16h-7"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></i><span data-i18n="biz.distributor">Distributor</span></a>
+              <a class="pk" href="#usaha" data-biz="kos"><i class="k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"></path><path d="M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 8h3M8.5 12h3M8.5 16h3"></path></svg></i><span data-i18n="biz.kosFull">Kos &amp; properti</span></a>
+              <a class="pk" href="#usaha" data-biz="kantor"><i class="k7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><span data-i18n="biz.kantorFull">Kantor &amp; tim</span></a>
+            </div>
+          </div>
+          <div class="hero-cta">
+            <a class="wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+              <span data-i18n="cta.wa">Chat WhatsApp</span>
+            </a>
+            <small data-i18n="cta.waDesktopNote">Ngobrol 30 menit, gratis</small>
+          </div>
+        </div>
+
+        <div class="stage" role="group" aria-label="Simulasi layar contoh sistem" data-i18n-aria="aria.stage">
+          <div class="phone">
+            <a class="phone-go" href="#demo" data-demo="inventory" tabindex="-1" aria-hidden="true"></a>
+            <div class="phone-slides">
+              <img class="on" src="./assets/img/hero-inventory-mobile.webp" alt="Simulasi stok toko" width="270" height="480" data-i18n-alt="tag.stok">
+              <img src="./assets/img/hero-payroll-mobile.webp" alt="Simulasi gaji dan BPJS" width="270" height="480" data-i18n-alt="tag.gaji">
+              <img src="./assets/img/hero-trend-mobile.webp" alt="Simulasi proyeksi omzet" width="270" height="480" data-i18n-alt="tag.omzet">
+              <img src="./assets/img/hero-property-mobile.webp" alt="Simulasi okupansi kos" width="270" height="480" data-i18n-alt="tag.kos">
+            </div>
+          </div>
+          <div class="tags">
+            <a class="tag t1 on" data-i="0" data-demo="inventory" href="#demo" data-i18n="tag.stok">Stok toko</a>
+            <a class="tag t2" data-i="1" data-demo="payroll" href="#demo" data-i18n="tag.gaji">Gaji &amp; BPJS</a>
+            <a class="tag t3" data-i="2" data-demo="trend" href="#demo" data-i18n="tag.omzet">Omzet &amp; proyeksi</a>
+            <a class="tag t4" data-i="3" data-demo="property-kpi" href="#demo" data-i18n="tag.kos">Kamar kos</a>
+          </div>
+          <p class="cap" data-i18n="hero.stageCap">Simulasi antarmuka sistem. Ketuk label untuk melihat detail.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kartu Layanan Menonjol di Beranda Desktop: AI Agent untuk Operasional Usaha -->
+    <section class="ai-spotlight" aria-label="AI Agent untuk Operasional Usaha" data-i18n-aria="aiAgent.title">
+      <div class="wrap">
+        <div class="ai-spot-card">
+          <div class="ai-spot-copy">
+            <span class="ai-spot-pill" data-i18n="aiAgent.badge">Layanan Unggulan</span>
+            <h2 data-i18n="aiAgent.title">AI Agent untuk Operasional Usaha</h2>
+            <p data-i18n="aiAgent.subtitle">Asisten AI yang terhubung ke data usaha Anda. Cukup perintah lewat chat.</p>
+          </div>
+          <div class="ai-spot-actions">
+            <button type="button" class="ai-spot-btn" data-demo="ai-agent" data-i18n="aiAgent.openDetail">Lihat detail &amp; simulasi</button>
+            <a class="ai-spot-wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20tertarik%20dengan%20AI%20Agent%20untuk%20operasional%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="ai-agent">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+              <span data-i18n="cta.wa">Chat WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block finder" id="usaha">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 data-i18n-html="finder.title">Pilih usaha Anda, <em>lihat yang bisa jalan sendiri.</em></h2>
+            <p class="sub" data-i18n="finder.sub">Setiap kartu menampilkan simulasi antarmuka dan alur kerjanya.</p>
+          </div>
+          <a href="#demo"><span data-i18n="finder.all">Lihat semua 30 contoh</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a>
+        </div>
+
+        <div class="fd">
+          <div class="fd-biz" role="tablist" aria-label="Jenis usaha" data-i18n-aria="aria.bizList" aria-orientation="vertical">
+            <button type="button" role="tab" id="ub-fnb" aria-controls="up-fnb" aria-selected="true" data-biz="fnb"><i class="k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"></path><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3.5v2M12 3.5v2"></path></svg></i><span><b data-i18n="biz.fnbFull">F&amp;B</b><small data-i18n="biz.fnbSub">Kafe, resto, katering</small></span></button>
+            <button type="button" role="tab" id="ub-toko" aria-controls="up-toko" aria-selected="false" tabindex="-1" data-biz="toko"><i class="k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M4 9.5 5.5 4h13L20 9.5V20H4Z"></path><path d="M9 20v-5h6v5"></path></svg></i><span><b data-i18n="biz.tokoFull">Toko &amp; retail</b><small data-i18n="biz.tokoSub">Minimarket, toko bangunan</small></span></button>
+            <button type="button" role="tab" id="ub-online" aria-controls="up-online" aria-selected="false" tabindex="-1" data-biz="online"><i class="k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h14l-1 12H6Z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></i><span><b data-i18n="biz.online">Online shop</b><small data-i18n="biz.onlineSub">Marketplace, TikTok Shop, IG</small></span></button>
+            <button type="button" role="tab" id="ub-jasa" aria-controls="up-jasa" aria-selected="false" tabindex="-1" data-biz="jasa"><i class="k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span><b data-i18n="biz.jasaFull">Jasa &amp; booking</b><small data-i18n="biz.jasaSub">Salon, studio, laundry, klinik</small></span></button>
+            <button type="button" role="tab" id="ub-distributor" aria-controls="up-distributor" aria-selected="false" tabindex="-1" data-biz="distributor"><i class="k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 6h11v10H3Z"></path><path d="M14 9h4l3 3.5V16h-7"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></i><span><b data-i18n="biz.distributor">Distributor</b><small data-i18n="biz.distributorSub">Grosir, tim sales lapangan</small></span></button>
+            <button type="button" role="tab" id="ub-kos" aria-controls="up-kos" aria-selected="false" tabindex="-1" data-biz="kos"><i class="k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"></path><path d="M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 8h3M8.5 12h3M8.5 16h3"></path></svg></i><span><b data-i18n="biz.kosFull">Kos &amp; properti</b><small data-i18n="biz.kosSub">Kos, kontrakan, sewa</small></span></button>
+            <button type="button" role="tab" id="ub-kantor" aria-controls="up-kantor" aria-selected="false" tabindex="-1" data-biz="kantor"><i class="k7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><span><b data-i18n="biz.kantorFull">Kantor &amp; tim</b><small data-i18n="biz.kantorSub">Perusahaan, tim 10+ orang</small></span></button>
+          </div>
+
+          <div class="fd-main">
+            <div class="fd-panel" role="tabpanel" id="up-fnb" aria-labelledby="ub-fnb">
+              <div class="fd-top"><b data-i18n="biz.fnbFull">F&amp;B</b><span data-i18n="biz.fnbSub">Kafe, resto, katering</span></div>
+              <div class="fd-grid">
+                <a class="fd-card on" href="#demo" data-demo="kasir" data-poster="./assets/img/screen-kasir.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M6 3h12v18l-2.5-1.5L13 21l-2.5-1.5L8 21l-2-1.2Z"></path><path d="M9 8h6M9 12h6M9 16h3"></path></svg></i><span class="tx"><b>Kasir &amp; stok</b><small>Jualan, stok, dan bon pelanggan dari HP kasir.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="tutup-toko" data-poster="./assets/img/screen-tutup-toko.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"></path></svg></i><span class="tx"><b>Laporan tutup toko</b><small>Kas, checklist, dan selisih tiap outlet tiap malam.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="hpp" data-poster="./assets/img/screen-hpp.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8a1.4 1.4 0 0 1 0 2l-7 7a1.4 1.4 0 0 1-2 0Z"></path><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><b>HPP &amp; untung per produk</b><small>Harga bahan naik, untung per kanal langsung kelihatan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="booking" data-poster="./assets/img/screen-booking.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span class="tx"><b>Booking &amp; DP</b><small>Jadwal, uang muka, dan aturan batal yang tertulis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-tim" data-poster="./assets/img/screen-laporan-tim.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="5" y="4.5" width="14" height="16.5" rx="2"></rect><path d="M9 4.5V3.8A.8.8 0 0 1 9.8 3h4.4a.8.8 0 0 1 .8.8v.7M8.5 11l2 2 4-4M8.5 17h7"></path></svg></i><span class="tx"><b>Laporan harian tim</b><small>Siapa sudah lapor, siapa di bawah target, catatan tiap orang.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="payroll" data-poster="./assets/img/screen-payroll.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><b>Gaji, BPJS &amp; PPh 21</b><small>Perhitungan gaji, potongan, dan slip gaji otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-keuangan" data-poster="./assets/img/screen-laporan-keuangan.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="website-usaha" data-poster="./assets/img/screen-website-usaha.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="M3.5 9h17M8 14h4"></path></svg></i><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-fnb"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-toko" aria-labelledby="ub-toko" hidden>
+              <div class="fd-top"><b data-i18n="biz.tokoFull">Toko &amp; retail</b><span data-i18n="biz.tokoSub">Minimarket, toko bangunan</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="kasir" data-poster="./assets/img/screen-kasir.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M6 3h12v18l-2.5-1.5L13 21l-2.5-1.5L8 21l-2-1.2Z"></path><path d="M9 8h6M9 12h6M9 16h3"></path></svg></i><span class="tx"><b>Kasir &amp; stok</b><small>Jualan, stok, dan bon pelanggan dari HP kasir.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="stok-opname" data-poster="./assets/img/screen-stok-opname.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><span class="tx"><b>Stok opname</b><small>Selisih hitung fisik vs sistem, dan barang keluar tanpa alasan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="inventory" data-poster="./assets/img/screen-inventory.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><span class="tx"><b>Stok toko &amp; gudang</b><small>Barang yang perlu dikirim dan dipesan hari ini.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="tutup-toko" data-poster="./assets/img/screen-tutup-toko.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"></path></svg></i><span class="tx"><b>Laporan tutup toko</b><small>Kas, checklist, dan selisih tiap outlet tiap malam.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="root-cause" data-poster="./assets/img/screen-root-cause.svg"><i class="ic k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="10.5" cy="10.5" r="6.5"></circle><path d="m20 20-4.8-4.8"></path></svg></i><span class="tx"><b>Kenapa omzet turun</b><small>Cabang, segmen, dan channel yang paling berpengaruh.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="payroll" data-poster="./assets/img/screen-payroll.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><b>Gaji, BPJS &amp; PPh 21</b><small>Perhitungan gaji, potongan, dan slip gaji otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-keuangan" data-poster="./assets/img/screen-laporan-keuangan.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="website-usaha" data-poster="./assets/img/screen-website-usaha.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="M3.5 9h17M8 14h4"></path></svg></i><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-toko"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-online" aria-labelledby="ub-online" hidden>
+              <div class="fd-top"><b data-i18n="biz.online">Online shop</b><span data-i18n="biz.onlineSub">Marketplace, TikTok Shop, IG</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="jastip" data-poster="./assets/img/screen-jastip.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 8h14l-1 12H6Z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></i><span class="tx"><b>Rekap jastip</b><small>Pesanan per pelanggan, daftar belanja per toko, sisa tagihan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="hpp" data-poster="./assets/img/screen-hpp.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8a1.4 1.4 0 0 1 0 2l-7 7a1.4 1.4 0 0 1-2 0Z"></path><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><b>HPP &amp; untung per produk</b><small>Harga bahan naik, untung per kanal langsung kelihatan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="leads" data-poster="./assets/img/screen-leads.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span class="tx"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="status-order" data-poster="./assets/img/screen-status-order.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></i><span class="tx"><b>Status order per nota</b><small>Nota yang telat janji dan yang siap diambil, per staf.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="inventory" data-poster="./assets/img/screen-inventory.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><span class="tx"><b>Stok toko &amp; gudang</b><small>Barang yang perlu dikirim dan dipesan hari ini.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="dash-ads" data-poster="./assets/img/card-dash-ads.svg" data-wide><i class="ic k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="7" y="11" width="3" height="6" rx="1" stroke="none"></rect><rect class="f" x="12" y="7" width="3" height="10" rx="1" stroke="none"></rect><rect class="f" x="17" y="9" width="3" height="8" rx="1" stroke="none"></rect><path d="M4 4v15a1 1 0 0 0 1 1h15"></path><path d="M8.5 16v-4M13.5 16V8M18.5 16v-6"></path></svg></i><span class="tx"><b>Dashboard iklan: mana yang balik modal</b><small>Biaya, calon pelanggan, dan hasil per kanal dan kampanye.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-keuangan" data-poster="./assets/img/screen-laporan-keuangan.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="website-usaha" data-poster="./assets/img/screen-website-usaha.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="M3.5 9h17M8 14h4"></path></svg></i><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-online"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-jasa" aria-labelledby="ub-jasa" hidden>
+              <div class="fd-top"><b data-i18n="biz.jasaFull">Jasa &amp; booking</b><span data-i18n="biz.jasaSub">Salon, studio, laundry, klinik</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="booking" data-poster="./assets/img/screen-booking.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg></i><span class="tx"><b>Booking &amp; DP</b><small>Jadwal, uang muka, dan aturan batal yang tertulis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="status-order" data-poster="./assets/img/screen-status-order.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></i><span class="tx"><b>Status order per nota</b><small>Nota yang telat janji dan yang siap diambil, per staf.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#client" data-case="ai-telepon" data-poster="./assets/img/card-ai-telepon.svg" data-wide><i class="ic k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><span class="fd-badge" data-i18n="finder.badgeAi">Contoh alur AI</span><b>Asisten AI untuk telepon &amp; pemesanan jasa</b><small>Catat booking otomatis lalu teruskan ringkasan job ke tim.</small></span><em><span data-i18n="finder.seeCase">Lihat ringkasan</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="leads" data-poster="./assets/img/screen-leads.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span class="tx"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="coaching" data-poster="./assets/img/screen-coaching.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M11 3.5 12.9 8.6 18 10.5 12.9 12.4 11 17.5 9.1 12.4 4 10.5 9.1 8.6Z"></path><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z"></path></svg></i><span class="tx"><b>Progres klien</b><small>Klien yang mulai kendor ketahuan lebih dulu.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-tim" data-poster="./assets/img/screen-laporan-tim.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="5" y="4.5" width="14" height="16.5" rx="2"></rect><path d="M9 4.5V3.8A.8.8 0 0 1 9.8 3h4.4a.8.8 0 0 1 .8.8v.7M8.5 11l2 2 4-4M8.5 17h7"></path></svg></i><span class="tx"><b>Laporan harian tim</b><small>Siapa sudah lapor, siapa di bawah target, catatan tiap orang.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-keuangan" data-poster="./assets/img/screen-laporan-keuangan.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="website-usaha" data-poster="./assets/img/screen-website-usaha.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="M3.5 9h17M8 14h4"></path></svg></i><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-jasa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-distributor" aria-labelledby="ub-distributor" hidden>
+              <div class="fd-top"><b data-i18n="biz.distributor">Distributor</b><span data-i18n="biz.distributorSub">Grosir, tim sales lapangan</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="sales-crm" data-poster="./assets/img/screen-sales-crm.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3.5 4.5h17l-6.5 8v6l-4 2v-8Z"></path></svg></i><span class="tx"><b>Pipeline penjualan</b><small>Deal yang closing bulan ini dan yang macet.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="commission" data-poster="./assets/img/screen-commission.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="8" width="17" height="12" rx="2"></rect><path d="M3.5 12h17M12 8v12M12 8c-1.5-3.5-5.5-3.5-5.5-1S10 8 12 8Zm0 0c1.5-3.5 5.5-3.5 5.5-1S14 8 12 8Z"></path></svg></i><span class="tx"><b>Komisi tim sales</b><small>Siapa capai target, dan rincian hitung komisinya.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="leads" data-poster="./assets/img/screen-leads.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span class="tx"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="inventory" data-poster="./assets/img/screen-inventory.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><span class="tx"><b>Stok toko &amp; gudang</b><small>Barang yang perlu dikirim dan dipesan hari ini.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="budget" data-poster="./assets/img/screen-budget.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Kas &amp; anggaran</b><small>Sisa kas akhir bulan dan pos yang lewat anggaran.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="root-cause" data-poster="./assets/img/screen-root-cause.svg"><i class="ic k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="10.5" cy="10.5" r="6.5"></circle><path d="m20 20-4.8-4.8"></path></svg></i><span class="tx"><b>Kenapa omzet turun</b><small>Cabang, segmen, dan channel yang paling berpengaruh.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-keuangan" data-poster="./assets/img/screen-laporan-keuangan.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-distributor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-kos" aria-labelledby="ub-kos" hidden>
+              <div class="fd-top"><b data-i18n="biz.kosFull">Kos &amp; properti</b><span data-i18n="biz.kosSub">Kos, kontrakan, sewa</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="property-kpi" data-poster="./assets/img/screen-property-kpi.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M5 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"></path><path d="M15 10h3a1 1 0 0 1 1 1v10M3 21h18M8.5 8h3M8.5 12h3M8.5 16h3"></path></svg></i><span class="tx"><b>Kos-kosan</b><small>Kamar terisi, kosong, dan yang telat bayar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="rental" data-poster="./assets/img/screen-rental.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="8" cy="15" r="4.5"></circle><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"></path></svg></i><span class="tx"><b>Sewa properti, 2 bahasa</b><small>Tunggakan sewa dan kontrak yang mau habis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="budget" data-poster="./assets/img/screen-budget.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Kas &amp; anggaran</b><small>Sisa kas akhir bulan dan pos yang lewat anggaran.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="leads" data-poster="./assets/img/screen-leads.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12Z"></path></svg></i><span class="tx"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#client" data-case="ai-telepon" data-poster="./assets/img/card-ai-telepon.svg" data-wide><i class="ic k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><span class="fd-badge" data-i18n="finder.badgeAi">Contoh alur AI</span><b>Asisten AI untuk telepon &amp; pemesanan jasa</b><small>Catat calon penyewa otomatis lalu teruskan ke pengelola.</small></span><em><span data-i18n="finder.seeCase">Lihat ringkasan</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="kanban" data-poster="./assets/img/screen-kanban.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="5" height="16" rx="1.5"></rect><rect class="f" x="10" y="4" width="5" height="11" rx="1.5"></rect><rect class="f" x="16.5" y="4" width="4" height="7" rx="1.5"></rect></svg></i><span class="tx"><b>Papan proyek tim</b><small>Tugas yang telat dan siapa yang kebanyakan kerjaan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="website-usaha" data-poster="./assets/img/screen-website-usaha.svg"><i class="ic k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="5" width="17" height="14" rx="2"></rect><path d="M3.5 9h17M8 14h4"></path></svg></i><span class="tx"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-kos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+
+            <div class="fd-panel" role="tabpanel" id="up-kantor" aria-labelledby="ub-kantor" hidden>
+              <div class="fd-top"><b data-i18n="biz.kantorFull">Kantor &amp; tim</b><span data-i18n="biz.kantorSub">Perusahaan, tim 10+ orang</span></div>
+              <div class="fd-grid">
+                <a class="fd-card" href="#demo" data-demo="payroll" data-poster="./assets/img/screen-payroll.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><span class="tx"><b>Gaji, BPJS &amp; PPh 21</b><small>Perhitungan gaji, potongan, dan slip gaji otomatis.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="laporan-tim" data-poster="./assets/img/screen-laporan-tim.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="5" y="4.5" width="14" height="16.5" rx="2"></rect><path d="M9 4.5V3.8A.8.8 0 0 1 9.8 3h4.4a.8.8 0 0 1 .8.8v.7M8.5 11l2 2 4-4M8.5 17h7"></path></svg></i><span class="tx"><b>Laporan harian tim</b><small>Siapa sudah lapor, siapa di bawah target, catatan tiap orang.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="hr-attrition" data-poster="./assets/img/screen-hr-attrition.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><span class="tx"><b>Turnover karyawan</b><small>Kantor yang lewat batas dan siapa yang mungkin keluar.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="happyhere" data-poster="./assets/img/screen-happyhere.svg"><i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="8" width="17" height="12" rx="2"></rect><path d="M3.5 12h17M12 8v12M12 8c-1.5-3.5-5.5-3.5-5.5-1S10 8 12 8Zm0 0c1.5-3.5 5.5-3.5 5.5-1S14 8 12 8Z"></path></svg></i><span class="tx"><b>Portal kegiatan karyawan</b><small>Acara kantor, panitia, anggaran, dan dokumentasi.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="kanban" data-poster="./assets/img/screen-kanban.svg"><i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="5" height="16" rx="1.5"></rect><rect class="f" x="10" y="4" width="5" height="11" rx="1.5"></rect><rect class="f" x="16.5" y="4" width="4" height="7" rx="1.5"></rect></svg></i><span class="tx"><b>Papan proyek tim</b><small>Tugas yang telat dan siapa yang kebanyakan kerjaan.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+                <a class="fd-card" href="#demo" data-demo="budget" data-poster="./assets/img/screen-budget.svg"><i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4v16"></path></svg></i><span class="tx"><b>Kas &amp; anggaran</b><small>Sisa kas akhir bulan dan pos yang lewat anggaran.</small></span><em><span data-i18n="finder.try">Lihat simulasi</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></em></a>
+              </div>
+              <a class="fd-wa" href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n-wa="biz-kantor"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg><span data-i18n="finder.wa">Usaha Anda butuh yang lain? Ceritakan di WhatsApp</span></a>
+            </div>
+          </div>
+
+          <div class="fd-phone" aria-hidden="true">
+            <div class="scr">
+              <img src="./assets/img/screen-kasir.svg" alt="" width="270" height="480">
+            </div>
+            <p class="fd-cap"><span data-i18n="finder.capPrefix">Simulasi layar: </span><b>Kasir &amp; stok</b></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band" id="client">
+      <div class="wrap">
+        <h2 data-i18n-html="proj.secTitle">Contoh sistem yang <em>bisa dibangun</em></h2>
+        <p class="sub"><span data-i18n="proj.secSub">Pola solusi nyata; rincian proyek asli akan diisi sesuai izin tampil.</span> <span class="hint" data-i18n="proj.swipeHint">Geser ke samping.</span></p>
+        <div class="swipe" data-swipe>
+          <button type="button" class="work" data-case="hris">
+            <div class="pic"><img src="./assets/img/card-hris.svg" alt="HRIS" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Sistem Web</span><b>HRIS: absen GPS sampai slip gaji</b><p>Absensi, cuti, dan lembur tersusun otomatis ke slip gaji.</p></div>
+          </button>
+          <button type="button" class="work" data-case="sales-app">
+            <div class="pic"><img src="./assets/img/card-sales-app.svg" alt="Sales App" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Aplikasi Lapangan</span><b>Aplikasi tim sales lapangan</b><p>Kunjungan, omzet, dan KPI tiap sales di satu tampilan.</p></div>
+          </button>
+          <button type="button" class="work" data-case="owner-dash">
+            <div class="pic"><img src="./assets/img/card-owner-dash.svg" alt="Owner Dashboard" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Dashboard</span><b>Dashboard owner &amp; pengingat tagihan</b><p>Omzet, tagihan lewat tempo, dan prioritas penagihan.</p></div>
+          </button>
+          <button type="button" class="work" data-case="customer-app">
+            <div class="pic"><img src="./assets/img/card-customer-app.svg" alt="Customer Portal" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Portal Pelanggan</span><b>Aplikasi pelanggan B2B</b><p>Pelanggan cek order, surat jalan, dan invoice sendiri dari HP.</p></div>
+          </button>
+          <button type="button" class="work" data-case="app-pm">
+            <div class="pic"><img src="./assets/img/card-app-kanban.svg" alt="Project Board" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Manajemen Tim</span><b>Papan proyek &amp; beban kerja tim</b><p>Pantau progres tugas dan kapasitas tim secara langsung.</p></div>
+          </button>
+          <button type="button" class="work" data-case="ai-telepon">
+            <div class="pic"><img src="./assets/img/card-ai-telepon.svg" alt="AI Call Assistant" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · AI &amp; Alur Kerja</span><b>Asisten AI untuk telepon &amp; pemesanan jasa</b><p>Catat permintaan dan booking otomatis lalu teruskan ke tim.</p></div>
+          </button>
+          <button type="button" class="work" data-case="old-support">
+            <div class="pic"><img src="./assets/img/card-old-support.svg" alt="AI Customer Support" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · AI &amp; Data</span><b>Asisten layanan pelanggan berbasis data</b><p>Cek data stok dan status order dulu sebelum membalas pelanggan.</p></div>
+          </button>
+          <button type="button" class="work" data-case="old-sync">
+            <div class="pic"><img src="./assets/img/card-old-sync.svg" alt="Order Sync" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Otomasi Order</span><b>Sinkronisasi pesanan toko online anti-hilang</b><p>Verifikasi otomatis agar tidak ada order yang terlewat.</p></div>
+          </button>
+          <button type="button" class="work" data-case="old-invoice">
+            <div class="pic"><img src="./assets/img/card-old-invoice.svg" alt="Invoice Reader" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Dokumen</span><b>Pembacaan &amp; pengecekan invoice supplier</b><p>Ekstrak faktur PDF dan deteksi nomor invoice duplikat otomatis.</p></div>
+          </button>
+          <button type="button" class="work" data-case="old-report">
+            <div class="pic"><img src="./assets/img/card-old-report.svg" alt="Weekly Reports" loading="lazy" width="560" height="350"></div>
+            <div class="txt"><span class="label">Proyek contoh · Laporan</span><b>Laporan mingguan otomatis &amp; tervalidasi</b><p>Kompilasi laporan rutin lengkap dengan pengecekan konsistensi angka.</p></div>
+          </button>
+        </div>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="block catalog" id="demo">
+      <div class="wrap">
+        <h2 data-i18n-html="demo.secTitle">Semua simulasi, <em>sekali lihat.</em></h2>
+        <p class="sub" data-i18n="demo.secSub">30 contoh aplikasi &amp; dashboard dengan data simulasi. Ketuk untuk melihat alurnya.</p>
+        <div class="cat">
+          <div class="cat-g">
+            <div class="cat-h"><i class="k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></i><b data-i18n="grp.operasional">Stok &amp; operasional</b><span>11</span></div>
+            <button type="button" class="cat-r" data-demo="kasir"><b>Kasir &amp; stok</b><small>Jualan, stok, dan bon pelanggan dari HP kasir.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="stok-opname"><b>Stok opname</b><small>Selisih hitung fisik vs sistem, dan barang keluar tanpa alasan.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="jastip"><b>Rekap jastip</b><small>Pesanan per pelanggan, daftar belanja per toko, sisa tagihan.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="status-order"><b>Status order per nota</b><small>Nota yang telat janji dan yang siap diambil, per staf.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="inventory"><b>Stok toko &amp; gudang</b><small>Barang yang perlu dikirim dan dipesan hari ini.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="tutup-toko"><b>Laporan tutup toko</b><small>Kas, checklist, dan selisih tiap outlet tiap malam.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="booking"><b>Booking &amp; DP</b><small>Jadwal, uang muka, dan aturan batal yang tertulis.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="property-kpi"><b>Kos-kosan</b><small>Kamar terisi, kosong, dan yang telat bayar.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="rental"><b>Sewa properti, 2 bahasa</b><small>Tunggakan sewa dan kontrak yang mau habis.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="kanban"><b>Papan proyek tim</b><small>Tugas yang telat dan siapa yang kebanyakan kerjaan.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="coaching"><b>Progres klien</b><small>Klien yang mulai kendor ketahuan lebih dulu.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+
+          <div class="cat-g">
+            <div class="cat-h"><i class="k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"></path></svg></i><b data-i18n="grp.hris">HR &amp; gaji</b><span>4</span></div>
+            <button type="button" class="cat-r" data-demo="laporan-tim"><b>Laporan harian tim</b><small>Siapa sudah lapor, siapa di bawah target, catatan tiap orang.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="payroll"><b>Gaji, BPJS &amp; PPh 21</b><small>Perhitungan gaji, potongan, dan slip gaji otomatis.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="hr-attrition"><b>Turnover karyawan</b><small>Kantor yang lewat batas dan siapa yang mungkin keluar.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="happyhere"><b>Portal kegiatan karyawan</b><small>Acara kantor, panitia, anggaran, dan dokumentasi.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+
+          <div class="cat-g">
+            <div class="cat-h"><i class="k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M3 17 9 11l4 4 8-8v12H3Z" stroke="none"></path><path d="m3 17 6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></i><b data-i18n="grp.sales">Sales &amp; calon pelanggan</b><span>4</span></div>
+            <button type="button" class="cat-r" data-demo="sales-crm"><b>Pipeline penjualan</b><small>Deal yang closing bulan ini dan yang macet.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="commission"><b>Komisi tim sales</b><small>Siapa capai target, dan kenapa komisinya segitu.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="leads"><b>Calon pelanggan dari semua kanal</b><small>WhatsApp, Instagram, dan web jadi satu daftar.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="website-usaha"><b>Website &amp; landing page usaha</b><small>Halaman usaha yang rapi di HP, dengan tombol langsung ke WhatsApp.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+
+          <div class="cat-g">
+            <div class="cat-h"><i class="k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i><b data-i18n="grp.keuangan">Kas &amp; untung</b><span>3</span></div>
+            <button type="button" class="cat-r" data-demo="hpp"><b>HPP &amp; untung per produk</b><small>Harga bahan naik, untung per kanal langsung kelihatan.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="budget"><b>Kas &amp; anggaran</b><small>Sisa kas akhir bulan dan pos yang lewat anggaran.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="laporan-keuangan"><b>Laporan keuangan otomatis di Excel</b><small>Catat transaksi sekali, laba rugi dan arus kas terhitung otomatis.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+
+          <div class="cat-g">
+            <div class="cat-h"><i class="k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="7" y="11" width="3" height="6" rx="1" stroke="none"></rect><rect class="f" x="12" y="7" width="3" height="10" rx="1" stroke="none"></rect><rect class="f" x="17" y="9" width="3" height="8" rx="1" stroke="none"></rect><path d="M4 4v15a1 1 0 0 0 1 1h15"></path><path d="M8.5 16v-4M13.5 16V8M18.5 16v-6"></path></svg></i><b data-i18n="grp.dashboard">Laporan &amp; dashboard</b><span>6</span></div>
+            <button type="button" class="cat-r" data-demo="root-cause"><b>Kenapa omzet turun</b><small>Cabang, segmen, dan channel yang paling berpengaruh.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="trend"><b>Proyeksi omzet</b><small>Omzet bulan depan, plus puncak periode ramai.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="dash-ads"><b>Dashboard iklan: mana yang balik modal</b><small>Simulasi dashboard biaya dan hasil kampanye</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="dash-prod"><b>Produk mana yang benar-benar untung</b><small>Simulasi analisis margin bersih per kanal</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="dash-mrr"><b>Langganan: pendapatan dan churn</b><small>Simulasi pantauan pendapatan berulang</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="app-clean"><b>100 ribu baris berantakan jadi rapi</b><small>Simulasi pembersihan &amp; penyatuan tabel data</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+
+          <div class="cat-g">
+            <div class="cat-h"><i class="k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="4" y="8" width="16" height="12" rx="3"></rect><path d="M12 8V4.5M9 13.5v1.5M15 13.5v1.5M2 14h2M20 14h2"></path><circle cx="12" cy="3.5" r="1" fill="currentColor" stroke="none"></circle></svg></i><b data-i18n="grp.ai">AI &amp; otomasi</b><span>2</span></div>
+            <button type="button" class="cat-r" data-demo="ai-agent"><b>AI Agent untuk Operasional Usaha</b><small>Asisten AI yang terhubung ke data usaha Anda. Cukup perintah lewat chat.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+            <button type="button" class="cat-r" data-demo="ai"><b>AI balas chat dan angkat telepon</b><small>Jawaban dicek ke data usaha dulu sebelum dikirim.</small><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUGAS 1: Section Tentang Saya (Desktop, sebelum #cara-kerja) -->
+    <section class="block band about" id="tentang">
+      <div class="wrap">
+        <h2 data-i18n-html="about.title">Tentang <em>saya</em></h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n="about.p1">Halo, saya Roby. Sebelumnya saya bekerja sebagai Plant Engineer di perusahaan kontraktor pertambangan. Dari sana saya memahami bahwa pekerjaan berulang dan alur yang berbelit bisa menyita waktu, biaya, dan tenaga.</p>
+            <p class="about-sub" data-i18n="about.p2">Sekarang saya membantu pemilik usaha merapikan pekerjaan seperti itu lewat sistem yang disesuaikan dengan kebutuhan, dengan tujuan:</p>
+            <div class="about-promises">
+              <h3 data-i18n="about.promisesTitle">Yang bisa saya janjikan:</h3>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr1">Mulai dari satu masalah dulu, tidak langsung sistem besar</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr2">Dijelaskan dengan bahasa sehari-hari</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"></path></svg><span data-i18n="about.pr3">Anda diajari sampai bisa memakainya sendiri</span></li>
+              </ul>
+            </div>
+            <p class="about-close" data-i18n="about.close">Ceritakan pekerjaan yang paling merepotkan, kita buat jadi lebih mudah.</p>
+            <a class="wa about-cta" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+              <span data-i18n="cta.wa">Chat WhatsApp</span>
+            </a>
+          </div>
+          <ul class="about-benefits">
+            <li class="about-benefit">
+              <i class="ic k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v4"></path><rect class="f" x="3" y="8" width="18" height="12" rx="2.5"></rect><circle cx="16.5" cy="14" r="1.3" fill="currentColor" stroke="none"></circle></svg></i>
+              <span data-i18n="about.b1">Hemat biaya: mengurangi pemborosan dan kerja ulang</span>
+            </li>
+            <li class="about-benefit">
+              <i class="ic k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></i>
+              <span data-i18n="about.b2">Kerja efisien: tugas rutin selesai lebih cepat</span>
+            </li>
+            <li class="about-benefit">
+              <i class="ic k5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="m13 2-8 12h7l-1 8 8-12h-7Z"></path></svg></i>
+              <span data-i18n="about.b3">Lebih produktif: tim fokus ke hal yang lebih penting</span>
+            </li>
+            <li class="about-benefit">
+              <i class="ic k4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="f" d="M12 3 4 6.5v5.5c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5Z"></path><path d="m9 12 2 2 4-4"></path></svg></i>
+              <span data-i18n="about.b4">Lebih aman: risiko dan kesalahan lebih cepat ketahuan</span>
+            </li>
+            <li class="about-benefit">
+              <i class="ic k6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="f" x="3.5" y="4" width="17" height="16" rx="3"></rect><path d="M8 9h8M8 13h6M8 17h4"></path></svg></i>
+              <span data-i18n="about.b5">Sistem sederhana: alur ringkas dan mudah diikuti</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band" id="cara-kerja">
+      <div class="wrap">
+        <h2 data-i18n-html="how.title">Cara <em>kerjanya</em></h2>
+        <p class="sub" data-i18n="how.sub">Empat langkah sederhana, mulai dari obrolan gratis.</p>
+        <div class="steps">
+          <div class="step">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l.9-4.6A8 8 0 1 1 21 12Z"></path></svg></i>
+            <div><b data-i18n="how.s1.t">Ngobrol dulu, gratis</b><span data-i18n="how.s1.d">Ngobrol 30 menit. Ceritakan pekerjaan yang paling makan waktu.</span></div>
+          </div>
+          <div class="step">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M10 8.5v7l6-3.5Z"></path></svg></i>
+            <div><b data-i18n="how.s2.t">Coba demonya</b><span data-i18n="how.s2.d">Lihat dan coba langsung contoh sistem yang paling mirip usaha Anda.</span></div>
+          </div>
+          <div class="step">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M9 9v11"></path></svg></i>
+            <div><b data-i18n="how.s3.t">Saya bangunkan</b><span data-i18n="how.s3.d">Solusi disusun di atas Google Sheets atau alat kerja yang sudah Anda pakai.</span></div>
+          </div>
+          <div class="step">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"></rect><path d="M11 18h2"></path></svg></i>
+            <div><b data-i18n="how.s4.t">Anda pantau dari HP</b><span data-i18n="how.s4.d">Angka, rekap, dan pengingat berjalan lebih teratur.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="close" id="kontak">
+      <div class="wrap">
+        <h2 data-i18n-html="close.title">Mulai dari <em>satu obrolan.</em></h2>
+        <a class="wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+          <span data-i18n="cta.wa">Chat WhatsApp</span>
+        </a>
+        <small><span data-i18n="cta.closeNotePrefix">Ngobrol 30 menit, gratis · atau email ke </span><a href="mailto:robbi07k@gmail.com">robbi07k@gmail.com</a></small>
+        <button type="button" class="cek" data-open-quiz data-i18n="close.cek">Atau cek bisnis Anda dulu, 60 detik</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="bar">
+    <a class="wa" href="https://wa.me/6281348934399?text=Halo%20Mas%20Roby%2C%20saya%20melihat%20portofolio%20Anda.%20Saya%20ingin%20berdiskusi%20tentang%20otomatisasi%20pekerjaan%20di%20usaha%20saya." target="_blank" rel="noopener" data-i18n-wa="default">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.45 1.33-2 1.38-.51.05-1.16.07-1.87-.12-.43-.13-.98-.32-1.69-.62-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"></path></svg>
+      <span data-i18n="cta.waFree">Chat WhatsApp, gratis</span>
+    </a>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span data-i18n="footer.role">Mas Roby Kusno · Business Automation Specialist</span>
+      <a href="#main" data-i18n="footer.home">Beranda</a>
+      <a href="#usaha" data-i18n="footer.pick">Pilih Usaha</a>
+      <a href="#demo" data-i18n="footer.demo">Simulasi</a>
+      <a href="mailto:robbi07k@gmail.com">robbi07k@gmail.com</a>
+      <a href="https://wa.me/6281348934399" target="_blank" rel="noopener" data-i18n="footer.wa">WhatsApp</a>
+      <span>&copy; 2024–2026</span>
+    </div>
+  </footer>
+
+  <dialog class="site-modal" aria-label="Detail" data-i18n-aria="aria.detail">
+    <div class="sm-wrap">
+      <div class="sm-top">
+        <button type="button" class="sm-close" aria-label="Tutup" data-i18n-aria="aria.close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+      <div class="sm-body"></div>
+    </div>
+  </dialog>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mas Roby Kusno",
+    "jobTitle": "Business Automation Specialist",
+    "email": "robbi07k@gmail.com"
+  }
+  </script>
+  <script defer src="./js/portfolio-data.js"></script>
+  <script defer src="./js/i18n.js"></script>
+  <script defer src="./js/ai-agent-sim.js"></script>
+  <script defer src="./js/demo-inventory.js"></script>
+  <script defer src="./js/render-modals.js"></script>
+  <script defer src="./js/quiz.js"></script>
+  <script defer src="./js/main.js"></script>
+  <script defer src="./js/mobile-app.js"></script>
+</body>
+</html>

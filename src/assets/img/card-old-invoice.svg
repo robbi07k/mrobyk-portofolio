@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350">
+  <rect width="560" height="350" fill="#f4f6f9"/>
+  <rect x="0" y="0" width="560" height="40" fill="#ffffff"/>
+  <line x1="0" y1="40" x2="560" y2="40" stroke="#e3e8ee"/>
+  <circle cx="22" cy="20" r="5" fill="#cbd5e1"/>
+  <circle cx="38" cy="20" r="5" fill="#cbd5e1"/>
+  <circle cx="54" cy="20" r="5" fill="#cbd5e1"/>
+  <rect x="80" y="10" width="160" height="20" rx="10" fill="#eaf1ff"/>
+  <text x="160" y="24" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700" fill="#2563eb">Contoh Workflow</text>
+  <rect x="20" y="56" width="165" height="92" rx="14" fill="#ffffff" stroke="#e3e8ee"/>
+  <text x="34" y="84" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#56626e">Status Alur</text>
+  <text x="34" y="114" font-family="Inter,Segoe UI,sans-serif" font-size="20" font-weight="800" fill="#2563eb">Otomatis</text>
+  <rect x="34" y="126" width="90" height="6" rx="3" fill="#eaf1ff"/>
+  <rect x="197" y="56" width="165" height="92" rx="14" fill="#ffffff" stroke="#e3e8ee"/>
+  <text x="211" y="84" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#56626e">Sumber Data</text>
+  <text x="211" y="114" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="800" fill="#101820">Terhubung</text>
+  <rect x="211" y="126" width="110" height="6" rx="3" fill="#e3e8ee"/>
+  <rect x="374" y="56" width="166" height="92" rx="14" fill="#ffffff" stroke="#e3e8ee"/>
+  <text x="388" y="84" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="600" fill="#56626e">Akses HP &amp; PC</text>
+  <text x="388" y="114" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="800" fill="#0f7a42">Siap Pakai</text>
+  <rect x="388" y="126" width="95" height="6" rx="3" fill="#dcfce7"/>
+  <rect x="20" y="162" width="520" height="168" rx="16" fill="#ffffff" stroke="#e3e8ee"/>
+  <text x="38" y="194" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="800" fill="#101820">Pembaca Invoice Supplier PDF</text>
+  <text x="38" y="216" font-family="Inter,Segoe UI,sans-serif" font-size="12.5" fill="#56626e">Ekstrak item, cek duplikat, &amp; cocokkan total otomatis</text>
+  <rect x="38" y="242" width="104" height="66" rx="10" fill="#eaf1ff"/>
+  <rect x="154" y="242" width="118" height="66" rx="10" fill="#f8fafc" stroke="#e3e8ee"/>
+  <rect x="284" y="242" width="118" height="66" rx="10" fill="#f8fafc" stroke="#e3e8ee"/>
+  <rect x="414" y="242" width="108" height="66" rx="10" fill="#2563eb"/>
+  <text x="90" y="280" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#2563eb">Input</text>
+  <text x="213" y="280" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#101820">Validasi</text>
+  <text x="343" y="280" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#101820">Rekap</text>
+  <text x="468" y="280" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Laporan</text>
+</svg>

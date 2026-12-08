@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 480" width="270" height="480">
+  <rect width="270" height="480" fill="#f3f6fb"/>
+  <rect x="0" y="0" width="270" height="64" fill="#0f7a42"/>
+  <text x="18" y="26" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#ffffff" opacity="0.85">SIMULASI DENGAN DATA CONTOH</text>
+  <text x="18" y="47" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Laporan Keuangan Excel</text>
+  <rect x="18" y="78" width="234" height="68" rx="14" fill="#ffffff" stroke="#e4e9f0"/>
+  <text x="30" y="99" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="600" fill="#5d6875">Laba Bersih Bulan Ini</text>
+  <text x="30" y="125" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="800" fill="#0f7a42">Rp 18.450.000</text>
+  <rect x="18" y="156" width="112" height="58" rx="12" fill="#ffffff" stroke="#e4e9f0"/>
+  <text x="28" y="176" font-family="Inter,Segoe UI,sans-serif" font-size="10" fill="#5d6875">Pendapatan</text>
+  <text x="28" y="198" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="800" fill="#0f1722">Rp 42,5 jt</text>
+  <rect x="140" y="156" width="112" height="58" rx="12" fill="#ffffff" stroke="#e4e9f0"/>
+  <text x="150" y="176" font-family="Inter,Segoe UI,sans-serif" font-size="10" fill="#5d6875">Saldo Kas</text>
+  <text x="150" y="198" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="800" fill="#2563eb">Rp 31,2 jt</text>
+  <rect x="18" y="226" width="234" height="190" rx="14" fill="#ffffff" stroke="#e4e9f0"/>
+  <text x="30" y="249" font-family="Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="700" fill="#0f1722">Sheet: Laba Rugi &amp; Arus Kas</text>
+  <line x1="30" y1="262" x2="240" y2="262" stroke="#edf0f5"/>
+  <text x="30" y="284" font-family="Inter,Segoe UI,sans-serif" font-size="11" fill="#0f1722">Penjualan Toko &amp; Kafe</text>
+  <text x="240" y="284" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#0f7a42">+42,5 jt</text>
+  <text x="30" y="310" font-family="Inter,Segoe UI,sans-serif" font-size="11" fill="#0f1722">Bahan &amp; Barang Dagang</text>
+  <text x="240" y="310" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#dc2626">-15,2 jt</text>
+  <text x="30" y="336" font-family="Inter,Segoe UI,sans-serif" font-size="11" fill="#0f1722">Gaji &amp; Operasional</text>
+  <text x="240" y="336" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#dc2626">-8,8 jt</text>
+  <text x="30" y="362" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" fill="#5d6875">Modal/Pinjaman (Non-Pendapatan)</text>
+  <text x="240" y="362" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700" fill="#2563eb">Ke Arus Kas</text>
+  <rect x="30" y="378" width="210" height="24" rx="8" fill="#ecfdf5"/>
+  <text x="135" y="394" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="700" fill="#0f7a42">Semua Sheet Terhitung Otomatis</text>
+  <rect x="18" y="430" width="234" height="34" rx="17" fill="#0f7a42"/>
+  <text x="135" y="451" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Simulasi dengan data contoh</text>
+</svg>

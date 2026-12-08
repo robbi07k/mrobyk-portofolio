@@ -1,0 +1,9 @@
+# Reference site belongs to third parties and is read-only local study material
+reference/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log

@@ -1,0 +1,18 @@
+# 13 - Perbaikan Komponen dan Section
+
+| Bagian | File | Sebelum → sesudah | Alasan |
+|---|---|---|---|
+| A1 | `src/css/components.css` | Padding `.chip-group` 4px → `var(--space-2)` di semua sisi. | Menyediakan ruang untuk outline fokus 6px agar tidak terpotong oleh scroll container. |
+| A2 | `src/styleguide.html` | Urutan ikon centang pada chip berbeda-beda → ikon selalu mendahului teks. | Menjaga pola markup dan susunan visual konsisten. |
+| A3 | `src/css/components.css`, `src/index.html`, `src/styleguide.html` | Seluruh kartu berupa tautan dengan `aria-label` → kartu `<article>` dengan satu tautan di judul, stretched link, state fokus pada kartu, dan aksi dekoratif. | Mempertahankan nama kartu yang terlihat sebagai nama aksesibel dan menghindari penggantian teks judul/deskripsi. |
+| A4 | `src/css/tokens.css`, `src/css/components.css` | Judul/deskripsi/tombol memakai 0.875rem → token `--font-size-card-title: 1.125rem` dan `--font-size-body-small: 0.9375rem`; judul kartu/langkah memakai font heading tebal 700. | Memperjelas hirarki tipografi dan meningkatkan keterbacaan. |
+| A5 | `src/index.html`, `src/styleguide.html`, `src/css/components.css` | Daftar langkah tanpa penanda list eksplisit dan kolom otomatis → `role="list"` dan tepat tiga kolom mulai 768px. | Menjaga semantik daftar VoiceOver/Safari serta mencegah susunan tablet 2+1. |
+| A6 | `src/css/components.css`, `src/styleguide.html` | Tombol disabled masih berubah ketika hover/active → warna dan transform dinetralkan; tautan disabled tidak menerima pointer. | State disabled tidak tampak atau berperilaku aktif. |
+| A7 | `src/css/layout.css` | `.header-contact` ikut disembunyikan pada aturan awal; tautan nav tidak memiliki hover → aturan hide hanya pada nav desktop dan hover ditambahkan untuk kedua nav. | Menghapus deklarasi yang langsung ditimpa serta memberikan umpan balik navigasi. |
+| A8 | `src/css/tokens.css` | Token yang tidak memiliki pemakai → dihapus: `--color-border-strong`, `--header-action-padding`, `--duration-medium`, `--font-size-button-large`, dan `--space-1`. | Menjaga token hanya untuk nilai yang digunakan. |
+| B | `docs/inspection/09-decisions.md`, `PRD.md` | Struktur awal mencantumkan section cara kerja terpisah → empat section utama; cara kerja menjadi subbagian layanan, pemilih usaha berada sebelum kartu, studi kasus berupa kartu tanpa dialog. | Jumlah section selaras dengan empat tautan nav dan scroll-spy. |
+| C | `src/index.html`, `src/css/sections.css` | Lima section kosong → hero, layanan/filter/kartu/proses, tiga kartu proyek, kontak, dan footer dengan placeholder. | Mengimplementasikan struktur yang disetujui tanpa menulis konten portofolio asli. |
+| D | `src/index.html`, `src/js/filter.js`, `src/css/components.css` | Filter belum tersedia → chip tersembunyi tanpa JS, dibuka saat enhancement aktif; satu kategori aktif, kartu disaring, jumlah diumumkan lewat live region. | Menjaga progressive enhancement dan mendukung keyboard/screen reader. |
+| Uji fokus keyboard | `src/js/filter.js` | Fokus keyboard pada chip yang sebagian berada di luar viewport → scroll chip secukupnya agar seluruh outline terlihat. | Mencegah ring fokus chip tengah dan terakhir terpotong oleh scroll container. |
+| Kontak | `docs/inspection/09-decisions.md`, `src/index.html`, `src/styleguide.html` | Nomor WhatsApp placeholder → tautan menggunakan nomor yang diberikan pemilik (`+6281348934399`); nilai telepon JSON-LD diselaraskan. | Mengarahkan CTA ke nomor kontak yang disediakan. |
+| Kontras | `docs/inspection/11-contrast-check.md` | Pemeriksaan kontras sebelumnya tidak mencakup teks di atas accent-soft → pasangan baru dihitung ulang; semuanya memenuhi AA. | Memastikan token yang dipakai chip dan media placeholder tetap terbaca. |

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" role="img" aria-label="Simulasi AI Agent untuk Operasional Usaha">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7ff"/>
+      <stop offset="100%" stop-color="#e8f0ff"/>
+    </linearGradient>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="560" height="350" rx="20" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="28" y="26" width="504" height="298" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="28" y="26" width="504" height="44" rx="18" fill="#0f172a"/>
+  <rect x="28" y="54" width="504" height="16" fill="#0f172a"/>
+  <text x="48" y="54" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">AI Agent untuk Operasional Usaha</text>
+  <rect x="442" y="38" width="72" height="22" rx="11" fill="#2563eb"/>
+  <text x="478" y="53" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">Simulasi</text>
+
+  <!-- 4-step pipeline -->
+  <rect x="48" y="88" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="96" y="109" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#1d4ed8">1. Chat</text>
+  <path d="M149 105h14m-4-4 4 4-4 4" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="168" y="88" width="106" height="34" rx="10" fill="#2563eb"/>
+  <text x="221" y="109" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2. AI Agent</text>
+  <path d="M279 105h14m-4-4 4 4-4 4" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="298" y="88" width="106" height="34" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="351" y="109" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#4338ca">3. Database</text>
+  <path d="M409 105h14m-4-4 4 4-4 4" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="428" y="88" width="84" height="34" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="470" y="109" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#047857">4. Balasan</text>
+
+  <!-- Chat preview -->
+  <rect x="248" y="140" width="264" height="40" rx="14" fill="#2563eb"/>
+  <text x="264" y="164" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Cek stok Susu UHT &amp; catat order #208</text>
+
+  <rect x="48" y="194" width="388" height="68" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="214" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#2563eb">AI Agent · Database Khusus Usaha</text>
+  <text x="64" y="234" font-family="Inter,Arial,sans-serif" font-size="12.5" fill="#0f172a">Susu UHT sisa 42L (Aman). Draf order #208 siap.</text>
+  <text x="64" y="251" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#b45309">Menunggu persetujuan supervisor sebelum simpan.</text>
+
+  <!-- Security footer chips -->
+  <rect x="48" y="278" width="144" height="28" rx="8" fill="#f1f5f9"/>
+  <text x="120" y="296" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">Server &amp; DB Khusus</text>
+  <rect x="202" y="278" width="148" height="28" rx="8" fill="#f1f5f9"/>
+  <text x="276" y="296" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">Akses Pengguna Terbatas</text>
+  <rect x="360" y="278" width="152" height="28" rx="8" fill="#ecfdf5"/>
+  <text x="436" y="296" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#047857">Butuh Persetujuan</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="100" fill="url(#bg)"/>
+  <circle cx="100" cy="76" r="32" fill="#ffffff" opacity="0.92"/>
+  <path d="M44 170 C48 134, 72 118, 100 118 C128 118, 152 134, 156 170" fill="#ffffff" opacity="0.92"/>
+  <circle cx="154" cy="154" r="24" fill="#0f172a" stroke="#ffffff" stroke-width="4"/>
+  <text x="154" y="160" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="800" fill="#ffffff">RK</text>
+</svg>
